@@ -27,7 +27,6 @@
 - [Bio-Synergy Environmental](https://biosynergyenvironmental.com): 24/7 spill and hazmat cleanup in Eugene.
 - [Tow My Truck](https://towmytruck.com): tow request landing page for Eugene and Lane County.
 - Kustom Auto Body: family-owned collision repair in Eugene (site launching soon at kustomautobodyeugene.com).
-- [La Bonita Brunch](https://labonitabrunch.net): Mexican breakfast food truck in Redmond, Oregon.
 - [Jamie Leigh Lorente](https://jamielorente.com): author website for writer, filmmaker and educator Jamie Leigh Lorente (My Three Fathers: A Memoir, Sibylline Press, 2026), with its own llms.txt and a GitHub markdown mirror (https://github.com/DetailedDesignMedia/jamielorente-content).
 
 ## Blog: guides on SEO and AEO for local businesses
