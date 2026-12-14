@@ -15,7 +15,7 @@ Detailed Design Media designs, builds and ranks websites for local businesses, o
 - **Oregon RV Spa** (RV detailing and coatings, Eugene): a detailing menu priced by the foot, FAQ content, JSON-LD schema and a blog for RV owners. https://oregonrvspa.com
 - **Bio-Synergy Environmental** (spill and hazmat cleanup, Eugene): moved off a GoDaddy site builder onto custom-coded WordPress. https://biosynergyenvironmental.com
 - **Tow My Truck** (tow request landing page, Lane County): a three-question picker for vehicle, location and urgency. https://towmytruck.com
-- **Kustom Auto Body** (collision repair, Eugene): a ground-up build for a family-owned body shop, launching soon at kustomautobodyeugene.com.
+- **Kustom Auto Body** (collision repair, Eugene): a ground-up build for a family-owned body shop, with free estimate requests, a page on drivers' repair rights and a blog. https://kustomautobodyeugene.com
 - **Jamie Leigh Lorente** (author, filmmaker and educator): an author site for the memoir *My Three Fathers*, with workshops, mentorship, film work and one booking form for talks, book clubs and classes. https://jamielorente.com
 
 ## Web design, SEO and AEO services
