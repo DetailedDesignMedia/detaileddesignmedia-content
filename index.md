@@ -8,7 +8,7 @@ Detailed Design Media designs, builds and ranks websites for local businesses, o
 
 ## Websites we've built
 
-Seven sites, from a 24/7 tow company to an author's book site.
+15+ sites built. Here are seven, from a 24/7 tow company to an author's book site.
 
 - **Puddle Jumper Towing & Recovery** (24/7 towing and heavy recovery, Eugene): a ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. https://puddlejumpertowing.com
 - **Oregon Detail Co** (auto detailing and ceramic coating, Eugene): our own shop's site, with service and ceramic coating pages, structured data and an llms.txt. https://oregondetail.com
