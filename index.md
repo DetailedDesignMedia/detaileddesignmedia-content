@@ -35,6 +35,7 @@ Starting prices for most local businesses. After the free audit or launch plan y
 - **Launch website:** from $3,500 (5 to 8 custom pages)
 - **Pro website:** from $6,500 (10 to 25 pages, booking or payments)
 - **Landing page:** from $1,200
+- **Updates and fixes:** $120/hour, one-hour minimum
 - **Care plan:** from $175/month
 - **Growth plan, local SEO and AEO:** from $900/month
 - **Google Ads management:** from $400/month, ad spend paid to Google separately
