@@ -40,6 +40,7 @@ Detailed Design Media is a small web design, SEO and AEO team in Eugene, Oregon,
 - [Get a free audit or launch plan](https://detaileddesignmedia.com/#start): Request form
 - [Blog](https://detaileddesignmedia.com/blog/): Guides on local SEO and AEO for small businesses
 - [Homepage in markdown](https://detaileddesignmedia.com/index.md)
+- [Payments](https://detaileddesignmedia.com/payments/): Pay an invoice or start the Care plan ($175/month) or Growth plan ($900/month) through Stripe
 - [Privacy policy](https://detaileddesignmedia.com/privacy-policy/): What the request form collects and how it is used
 
 ## Services
