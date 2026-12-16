@@ -1,6 +1,6 @@
 # Websites for auto detailing shops
 
-We own a detail shop. Oregon Detail Co has been in Eugene since 2016, and we built its website, SEO and AI search ourselves. Now we build the same kind of site for detailers and coating shops across Oregon.
+We own a detail shop. Oregon Detail Co has been in Eugene since 2016, and we built its website, SEO and AI search ourselves. Now we build the same kind of site for detailers and coating shops around Oregon, outside Lane County.
 
 Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
 
@@ -29,6 +29,8 @@ Three steps from first call to a site that ranks. You get a fixed quote before w
 **Should we show our prices?** Usually, yes. Starting prices help customers pick a package before they call. If your pricing depends on the vehicle, we can show "from" prices or build a quote form instead.
 
 **Do you know detailing, or just websites?** Both. Tanner is an IDA Certified Detailer and we run Oregon Detail Co in Eugene, so we know the difference between a polish and a correction, and how coating customers shop.
+
+**Do you work with detailers in Eugene or Springfield?** No. We run a detail shop in Eugene, so we don't build sites for other detailers in Lane County. Everywhere else in Oregon, we're glad to help.
 
 **How much does a website cost?** Launch websites start at $3,500 and larger Pro websites at $6,500. Care plans start at $175 a month, and freelance web work and mentoring is $120 an hour. You get a fixed, written quote after the free audit.
 
