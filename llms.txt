@@ -43,13 +43,11 @@ Detailed Design Media is a small web design, SEO and AEO team in Eugene, Oregon,
 - [Payments](https://detaileddesignmedia.com/payments/): Pay an invoice, pay for freelance web work and mentoring ($120/hour) or start the Care plan ($175/month) or Growth plan ($900/month) through Stripe
 - [Privacy policy](https://detaileddesignmedia.com/privacy-policy/): What the request form collects and how it is used
 
-## Areas and industries
+## Service areas
 
 - [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. Markdown: https://detaileddesignmedia.com/web-design-southern-oregon.md
 - [Web design in Salem](https://detaileddesignmedia.com/web-design-salem-oregon/): Web design, local SEO and AI search for Salem and Keizer businesses, with findings from 10 Salem websites. Markdown: https://detaileddesignmedia.com/web-design-salem-oregon.md
 - [Web design in Springfield](https://detaileddesignmedia.com/web-design-springfield-oregon/): Web design, local SEO and AI search for Springfield, Oregon businesses, with findings from Springfield websites. Markdown: https://detaileddesignmedia.com/web-design-springfield-oregon.md
-- [Auto detailing websites](https://detaileddesignmedia.com/websites-for-auto-detailing-shops/): Websites for auto detailers and ceramic coating shops outside Lane County, built by the owners of a Eugene detail shop. Markdown: https://detaileddesignmedia.com/websites-for-auto-detailing-shops.md
-- [Auto body websites](https://detaileddesignmedia.com/websites-for-auto-body-shops/): Websites for independent auto body and collision repair shops: estimate requests, insurance answers and more. Markdown: https://detaileddesignmedia.com/websites-for-auto-body-shops.md
 
 ## Services
 

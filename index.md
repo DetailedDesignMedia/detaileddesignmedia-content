@@ -62,13 +62,11 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 - [NAP consistency: why your name, address and phone must match everywhere](https://detaileddesignmedia.com/blog/nap-consistency/): NAP stands for name, address and phone. When they match across your website, Google, Apple, Bing and directories, search engines and AI assistants trust your listing more. Here's how to check and fix yours. Markdown: https://detaileddesignmedia.com/blog/nap-consistency.md
 - [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/): Google Search Console is free and shows exactly how your site performs in Google Search. Here's how to set it up and the four reports a small business owner should actually check. Markdown: https://detaileddesignmedia.com/blog/google-search-console-guide.md
 
-## Areas and industries
+## Service areas
 
 - [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. [Markdown](https://detaileddesignmedia.com/web-design-southern-oregon.md)
 - [Web design in Salem](https://detaileddesignmedia.com/web-design-salem-oregon/): Web design, local SEO and AI search for Salem and Keizer businesses, with findings from 10 Salem websites. [Markdown](https://detaileddesignmedia.com/web-design-salem-oregon.md)
 - [Web design in Springfield](https://detaileddesignmedia.com/web-design-springfield-oregon/): Web design, local SEO and AI search for Springfield, Oregon businesses, with findings from Springfield websites. [Markdown](https://detaileddesignmedia.com/web-design-springfield-oregon.md)
-- [Auto detailing websites](https://detaileddesignmedia.com/websites-for-auto-detailing-shops/): Websites for auto detailers and ceramic coating shops outside Lane County, built by the owners of a Eugene detail shop. [Markdown](https://detaileddesignmedia.com/websites-for-auto-detailing-shops.md)
-- [Auto body websites](https://detaileddesignmedia.com/websites-for-auto-body-shops/): Websites for independent auto body and collision repair shops: estimate requests, insurance answers and more. [Markdown](https://detaileddesignmedia.com/websites-for-auto-body-shops.md)
 
 ## Questions
 
