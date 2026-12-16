@@ -6,12 +6,10 @@ Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804
 
 ## What we found on 10 Southern Oregon websites
 
-In December 2026 we checked the homepages of 10 established auto body shops, detailers and roofers in Medford, Grants Pass, Ashland and Central Point. Most had the basics. The parts that get a business recommended by Google and AI assistants were hit and miss.
+In December 2026 we checked the homepages of 10 established auto body shops, detailers and roofers in Medford, Grants Pass, Ashland and Central Point. Most were missing the pieces that get a business recommended by Google and AI assistants.
 
-- **Named their city in the page title:** 8 of 10. The page title is one of the first things Google reads. Most got this right.
-- **Had an llms.txt file:** 7 of 10. A plain-text guide for AI assistants. Some website platforms now add one automatically, so it's quickly becoming normal.
-- **Had business schema:** 4 of 10. Structured data that tells Google and AI assistants the business type, address, hours and service area.
-- **Answered questions with a FAQ:** 3 of 10. Short, plain answers to the questions customers ask, which AI assistants can pick up and repeat.
+- **Had no FAQ:** 7 of 10. No plain answers to the questions customers ask, which is what AI assistants pick up and repeat.
+- **Had no business schema:** 6 of 10. Google and AI assistants had to guess the business type, address, hours and service area.
 - **Had no tap-to-call link:** 3 of 10. On a phone, the number was plain text instead of a button you can tap to call.
 
 We checked each homepage once, by hand, and we don't name the businesses. Want the same check on your own site?
@@ -26,11 +24,11 @@ We're in Eugene, a straight drive down I-5. The audit and quote happen by phone 
 
 ## Southern Oregon web design questions
 
-**Do you work with businesses outside Eugene?** Yes. We build for businesses around Oregon and already have a client with locations in Grants Pass and Ashland. The audit, quote and design reviews happen by phone, email and video.
+**Do you work with businesses in Southern Oregon?** Yes. We're based in Eugene and already have a client with shops in Grants Pass and Ashland. The free audit and quote happen by phone and email, and we'll drive down to meet you once we're working together.
 
-**Will you meet with us in person?** Yes. Once we're working together, we'll drive down and meet you at your business. Before that, the free audit and quote come by email and phone, so there's nothing to schedule.
+**Can you help us show up on Google Maps in Medford or Grants Pass?** Yes, though no one can promise a top spot. Map rankings come down to your Google Business Profile, your reviews, your website and how close the person searching is. We work on everything but the distance.
 
-**Can you get us into Google Maps results in Medford or Grants Pass?** We can improve your odds, but no one can promise a spot. Map rankings depend on your Google Business Profile, your reviews, your website and how close you are to the person searching. We work on everything except the distance.
+**Do you help with our Google listing too?** Yes. Your Google Business Profile is part of every audit, and we can set it up, clean it up, or coach you through managing it yourself.
 
 **How much does a website cost?** Launch websites start at $3,500 and larger Pro websites at $6,500. Care plans start at $175 a month, and freelance web work and mentoring is $120 an hour. You get a fixed, written quote after the free audit.
 

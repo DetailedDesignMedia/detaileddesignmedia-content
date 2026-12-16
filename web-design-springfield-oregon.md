@@ -4,15 +4,13 @@ Websites, local SEO and AI search for Springfield shops, trades and service busi
 
 Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
 
-## What we found on Springfield websites
+## What we found on 10 Springfield businesses
 
-In December 2026 we looked up 10 established Springfield plumbers, roofers, electricians, HVAC companies and auto shops. One had no website, only a Facebook page. The other nine were further along than most of Oregon, so a new site here has to do the whole job to stand out.
+In December 2026 we looked up 10 established Springfield plumbers, roofers, electricians, HVAC companies and auto shops. One had no website at all, only a Facebook page, and most of the rest were missing what gets a business recommended by Google and AI assistants.
 
-- **Named Springfield in the page title:** 9 of 9. Every site had the basics of local SEO in place.
-- **Had business schema:** 5 of 9. Structured data that tells Google and AI assistants the business type, address, hours and service area.
-- **Had an llms.txt file:** 5 of 9. A plain-text guide for AI assistants. About half the sites already had one.
-- **Answered questions with a FAQ:** 2 of 9. Short, plain answers to the questions customers ask, which AI assistants can pick up and repeat.
-- **Had no tap-to-call link:** 2 of 9. On a phone, the number was plain text instead of a button you can tap to call.
+- **Had no FAQ:** 8 of 10. Seven websites had none, and one business had no website at all.
+- **Had no business schema:** 5 of 10. Google and AI assistants had to guess the business type, address, hours and service area.
+- **Had no llms.txt file:** 5 of 10. AI assistants like ChatGPT had no plain-text guide to what the business does.
 
 We checked each homepage once, by hand, and we don't name the businesses. Want the same check on your own site?
 
@@ -26,11 +24,11 @@ We're in west Eugene, so meeting up is easy once you're a client. The free audit
 
 ## Springfield web design questions
 
-**Are you a Springfield web designer?** We're based at 860 Conger St in west Eugene and build for businesses across Eugene and Springfield. You work with Tanner and Natalie directly.
+**Do you work with businesses in Springfield?** Yes. Our office is at 860 Conger St in west Eugene, about 15 minutes from downtown Springfield, and you work with Tanner and Natalie directly. Once we're working together, we'll meet you at your business.
 
-**Will you meet with us in person?** Yes. Once we're working together we'll meet at your business. The free audit and quote come by email and phone first.
+**We already have a website. Do we need a new one?** Not always. The free audit shows what your current site is missing and what it would take to fix it. If a few changes will do the job, we'll tell you that instead of quoting a rebuild.
 
-**Our competitors' websites look fine. What would a new one change?** Looking fine isn't the same as getting the call. We focus on what brings in work: clear services, fast pages on phones, and the schema, FAQs and llms.txt that help Google and AI assistants recommend you.
+**Do you help with our Google listing too?** Yes. Your Google Business Profile is part of every audit, and we can set it up, clean it up, or coach you through managing it yourself.
 
 **How much does a website cost?** Launch websites start at $3,500 and larger Pro websites at $6,500. Care plans start at $175 a month, and freelance web work and mentoring is $120 an hour. You get a fixed, written quote after the free audit.
 
