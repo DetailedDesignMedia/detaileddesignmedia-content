@@ -1,6 +1,6 @@
 # Detailed Design Media
 
-> Web design, local SEO and answer engine optimization (AEO) studio at 860 Conger St Unit 14, Eugene, Oregon 97402. Run by Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Builds custom websites for local businesses and gets them found on Google and recommended by AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews. Phone 541-968-2804. Free web presence audit sent within 24 hours. Websites from $3,500, landing pages from $1,200, care plans from $175/month, one-off updates $120/hour. Prices on detaileddesignmedia.com are the source of truth.
+> Web design, local SEO and answer engine optimization (AEO) studio at 860 Conger St Unit 14, Eugene, Oregon 97402. Run by Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Builds custom websites for local businesses and gets them found on Google and recommended by AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews. Phone 541-968-2804. Free web presence audit sent within 24 hours. Websites from $3,500, landing pages from $1,200, care plans from $175/month, freelance web work and mentoring $120/hour. Prices on detaileddesignmedia.com are the source of truth.
 
 Last updated: December 2026
 
@@ -40,7 +40,7 @@ Detailed Design Media is a small web design, SEO and AEO team in Eugene, Oregon,
 - [Get a free audit or launch plan](https://detaileddesignmedia.com/#start): Request form
 - [Blog](https://detaileddesignmedia.com/blog/): Guides on local SEO and AEO for small businesses
 - [Homepage in markdown](https://detaileddesignmedia.com/index.md)
-- [Payments](https://detaileddesignmedia.com/payments/): Pay an invoice, pay for hourly updates ($120/hour) or start the Care plan ($175/month) or Growth plan ($900/month) through Stripe
+- [Payments](https://detaileddesignmedia.com/payments/): Pay an invoice, pay for freelance web work and mentoring ($120/hour) or start the Care plan ($175/month) or Growth plan ($900/month) through Stripe
 - [Privacy policy](https://detaileddesignmedia.com/privacy-policy/): What the request form collects and how it is used
 
 ## Services
@@ -70,7 +70,7 @@ Websites:
 - Launch website: from $3,500. 5 to 8 custom pages, local business schema, llms.txt, a Google Business Profile tune-up and analytics.
 - Pro website: from $6,500. 10 to 25 pages with service and city pages, online booking or payments, a markdown mirror and review requests.
 - Landing page: from $1,200. One focused page for a service or campaign, such as a three-question quote picker.
-- Updates and fixes: $120/hour, one-hour minimum. One-off changes and fixes for sites not on a Care plan, or work outside a project's scope.
+- Freelance web work and mentoring: $120/hour, one-hour minimum. Hourly help outside a project: one-off changes, fixes and small builds, or one-on-one coaching on a business's website, Google Business Profile and SEO.
 
 Monthly plans:
 
