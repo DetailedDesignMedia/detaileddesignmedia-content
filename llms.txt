@@ -116,6 +116,7 @@ Source: https://detaileddesignmedia.com/#work
 - [Bio-Synergy Environmental](https://biosynergyenvironmental.com): 24/7 spill and hazmat cleanup in Eugene. Moved off a GoDaddy site builder onto custom-coded WordPress, styled around the tree in its logo.
 - [Tow My Truck](https://towmytruck.com): tow request landing page for Eugene and Lane County, with a three-question picker for vehicle, location and urgency.
 - [Kustom Auto Body](https://kustomautobodyeugene.com): family-owned collision repair in Eugene. A ground-up build with free estimate requests, a page on drivers' repair rights with insurers, a blog and its own llms.txt.
+- [La Bonita Brunch](https://labonitabrunch.net): Mexican breakfast food truck in Redmond, Oregon. A menu with real food photos, online ordering for pickup and delivery, live open-or-closed hours and a Spanish-language section for a family-run food truck.
 - [Jamie Leigh Lorente](https://jamielorente.com): author website for writer, filmmaker and educator Jamie Leigh Lorente (My Three Fathers: A Memoir, Sibylline Press, 2026), with pages for her workshops, mentorship and films, one booking form for talks and book clubs, its own llms.txt and a GitHub markdown mirror (https://github.com/DetailedDesignMedia/jamielorente-content).
 
 ## Blog: guides on SEO and AEO for local businesses

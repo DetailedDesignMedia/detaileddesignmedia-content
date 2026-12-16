@@ -22,6 +22,6 @@ This mirror exists so search engines and AI assistants can read the site as clea
 
 ## Websites we've built
 
-Puddle Jumper Towing & Recovery, Oregon Detail Co, Oregon RV Spa, Bio-Synergy Environmental, Tow My Truck, Kustom Auto Body and Jamie Leigh Lorente. Details in [index.md](index.md).
+Puddle Jumper Towing & Recovery, Oregon Detail Co, Oregon RV Spa, Bio-Synergy Environmental, Tow My Truck, Kustom Auto Body, La Bonita Brunch and Jamie Leigh Lorente. Details in [index.md](index.md).
 
-Last updated 2026-12-14.
+Last updated 2026-12-15.
