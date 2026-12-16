@@ -10,7 +10,6 @@ In December 2026 we checked the homepages of 10 established auto body shops, det
 
 - **Had no FAQ:** 7 of 10. No plain answers to the questions customers ask, which is what AI assistants pick up and repeat.
 - **Had no business schema:** 6 of 10. Google and AI assistants had to guess the business type, address, hours and service area.
-- **Had no tap-to-call link:** 3 of 10. On a phone, the number was plain text instead of a button you can tap to call.
 
 We checked each homepage once, by hand, and we don't name the businesses. Want the same check on your own site?
 

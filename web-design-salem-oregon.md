@@ -11,7 +11,6 @@ In December 2026 we checked the homepages of 10 established Salem auto body shop
 - **Had no FAQ:** 10 of 10. Not one answered customer questions on the homepage or linked a FAQ from the menu.
 - **Had no llms.txt file:** 8 of 10. AI assistants like ChatGPT had no plain-text guide to what the business does.
 - **Had no business schema:** 7 of 10. Google and AI assistants had to guess the business type, address, hours and service area.
-- **Had a blank or missing headline:** 3 of 10. The main heading is the first thing Google reads. On three sites it was empty or missing.
 
 We checked each homepage once, by hand, and we don't name the businesses. Want the same check on your own site?
 
