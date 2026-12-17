@@ -1,6 +1,6 @@
 # Web design and SEO in Southern Oregon
 
-Websites, local SEO and AI search for shops, trades and service businesses in Grants Pass, Medford, Ashland and Roseburg. We already have a client with locations in Grants Pass and Ashland, and we'll meet you in person once we're working together.
+Websites, local SEO and AI search for shops, trades and service businesses in Grants Pass, Medford, Ashland and Roseburg. We built the site for Goodfellas Towing, with yards in Grants Pass, Medford and Ashland, and we'll meet you in person once we're working together.
 
 Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
 
@@ -23,7 +23,7 @@ We're in Eugene, a straight drive down I-5. The audit and quote happen by phone 
 
 ## Southern Oregon web design questions
 
-**Do you work with businesses in Southern Oregon?** Yes. We're based in Eugene and already have a client with shops in Grants Pass and Ashland. The free audit and quote happen by phone and email, and we'll drive down to meet you once we're working together.
+**Do you work with businesses in Southern Oregon?** Yes. We're based in Eugene and built the website for Goodfellas Towing, which has yards in Grants Pass, Medford and Ashland. The free audit and quote happen by phone and email, and we'll drive down to meet you once we're working together.
 
 **Can you help us show up on Google Maps in Medford or Grants Pass?** Yes, though no one can promise a top spot. Map rankings come down to your Google Business Profile, your reviews, your website and how close the person searching is. We work on everything but the distance.
 
