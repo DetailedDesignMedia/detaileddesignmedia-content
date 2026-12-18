@@ -66,6 +66,7 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 ## Service areas
 
 - [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. [Markdown](https://detaileddesignmedia.com/web-design-southern-oregon.md)
+- [AI search optimization in Eugene](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon/): AEO and GEO for local businesses: testing what ChatGPT, Google AI Mode, Bing and Gemini recommend, then fixing the profiles, directories and pages they read. [Markdown](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon.md)
 - [Web design in Salem](https://detaileddesignmedia.com/web-design-salem-oregon/): Web design, local SEO and AI search for Salem and Keizer businesses, with findings from 10 Salem websites. [Markdown](https://detaileddesignmedia.com/web-design-salem-oregon.md)
 - [Web design in Springfield](https://detaileddesignmedia.com/web-design-springfield-oregon/): Web design, local SEO and AI search for Springfield, Oregon businesses, with findings from Springfield websites. [Markdown](https://detaileddesignmedia.com/web-design-springfield-oregon.md)
 
