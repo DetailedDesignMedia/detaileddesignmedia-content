@@ -2,7 +2,7 @@
 
 Detailed Design Media designs, builds and ranks websites for local businesses, on Google and in AI assistants like ChatGPT. Sites are hand-coded, fast on phones and built to make the phone ring.
 
-- Phone: [541-968-2804](tel:+15419682804)
+- Phone: [541-600-4141](tel:+15416004141)
 - Email: admin@detaileddesignmedia.com
 - Address: 860 Conger St Unit 14, Eugene, OR 97402
 
@@ -80,4 +80,4 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 
 **What if my business isn't online yet?** Then we skip the audit and send a free launch plan with a fixed quote.
 
-**How do I get started?** Fill out the form at https://detaileddesignmedia.com/#start or call 541-968-2804. Online businesses get a custom audit within 24 hours.
+**How do I get started?** Fill out the form at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

@@ -2,7 +2,7 @@
 
 AEO and GEO for local businesses: getting you named when customers ask ChatGPT, Google's AI Mode, Gemini or Bing who to call. We're a two-person web design and SEO team in Eugene, and we ran this playbook on our own shop first.
 
-Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
+Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-600-4141 · admin@detaileddesignmedia.com
 
 ## How we get you recommended
 
@@ -39,4 +39,4 @@ Three steps, starting with a free audit. You see exactly what the assistants say
 
 ## Get a free audit
 
-Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-968-2804. Online businesses get a custom audit within 24 hours.
+Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

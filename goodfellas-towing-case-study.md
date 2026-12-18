@@ -22,8 +22,8 @@ The DDM website audit and Google PageSpeed on the homepage, old site against new
 
 A new design, real truck and job photos, rewritten copy and search setup: a page for each yard, plus pages for the towns and services, business details that Google and AI assistants can read, an llms.txt and a plain-text copy of every page.
 
-Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
+Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-600-4141 · admin@detaileddesignmedia.com
 
 ## Get a free audit
 
-Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-968-2804.
+Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141.

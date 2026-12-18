@@ -2,7 +2,7 @@
 
 Websites, local SEO and AI search for Springfield shops, trades and service businesses, from a two-person team at 860 Conger St in west Eugene.
 
-Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
+Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-600-4141 · admin@detaileddesignmedia.com
 
 ## What we found on 10 Springfield businesses
 
@@ -34,4 +34,4 @@ We're in west Eugene, so meeting up is easy once you're a client. The free audit
 
 ## Get a free audit
 
-Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-968-2804. Online businesses get a custom audit within 24 hours.
+Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

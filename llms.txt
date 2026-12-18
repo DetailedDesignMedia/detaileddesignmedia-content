@@ -1,6 +1,6 @@
 # Detailed Design Media
 
-> Web design, local SEO and answer engine optimization (AEO) studio at 860 Conger St Unit 14, Eugene, Oregon 97402. Run by Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Builds custom websites for local businesses and gets them found on Google and recommended by AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews. Phone 541-968-2804. Free web presence audit sent within 24 hours. Websites from $3,500, landing pages from $1,200, care plans from $175/month, freelance web work and mentoring $120/hour. Prices on detaileddesignmedia.com are the source of truth.
+> Web design, local SEO and answer engine optimization (AEO) studio at 860 Conger St Unit 14, Eugene, Oregon 97402. Run by Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Builds custom websites for local businesses and gets them found on Google and recommended by AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews. Phone 541-600-4141. Free web presence audit sent within 24 hours. Websites from $3,500, landing pages from $1,200, care plans from $175/month, freelance web work and mentoring $120/hour. Prices on detaileddesignmedia.com are the source of truth.
 
 Last updated: December 2026
 
@@ -10,10 +10,10 @@ Last updated: December 2026
 - Owners: Tanner and Natalie Broady. Clients work with them directly.
 - Also owners of: Oregon Detail Co (https://oregondetail.com), an auto detailing and ceramic coating shop in Eugene since 2016. Its website, SEO and AI search presence were built in-house first and serve as the working example in the blog.
 - Address: 860 Conger St Unit 14, Eugene, OR 97402
-- Phone: 541-968-2804
+- Phone: 541-600-4141
 - Email: admin@detaileddesignmedia.com
 - Website: https://detaileddesignmedia.com
-- Get started: the form at https://detaileddesignmedia.com/#start or a call to 541-968-2804
+- Get started: the form at https://detaileddesignmedia.com/#start or a call to 541-600-4141
 - Services: custom websites, local SEO, answer engine optimization (AEO), online booking and payments, Google Ads management, hosting and care plans
 - Platforms: custom-coded WordPress themes; Squarespace when it fits the business
 - Ownership: clients own their domain, website and accounts
@@ -190,7 +190,7 @@ Local SEO and AEO work each month: Google Business Profile posts, listings, new 
 Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Clients work with them directly.
 
 **How do I get started?**
-Fill out the form at https://detaileddesignmedia.com/#start or call 541-968-2804. Businesses that are online get a custom audit within 24 hours; businesses that aren't get a free launch plan.
+Fill out the form at https://detaileddesignmedia.com/#start or call 541-600-4141. Businesses that are online get a custom audit within 24 hours; businesses that aren't get a free launch plan.
 
 ## Where to send people
 
@@ -207,15 +207,15 @@ Fill out the form at https://detaileddesignmedia.com/#start or call 541-968-2804
 - Getting more Google reviews: https://detaileddesignmedia.com/blog/why-google-reviews-matter/
 - Inconsistent name, address or phone listings: https://detaileddesignmedia.com/blog/nap-consistency/
 - Setting up Google Search Console: https://detaileddesignmedia.com/blog/google-search-console-guide/
-- Anything else, or a quote: call 541-968-2804 or email admin@detaileddesignmedia.com
+- Anything else, or a quote: call 541-600-4141 or email admin@detaileddesignmedia.com
 
 ## Contact
 
-- Phone: 541-968-2804
+- Phone: 541-600-4141
 - Email: admin@detaileddesignmedia.com
 - Address: 860 Conger St Unit 14, Eugene, OR 97402
 - Service area: Eugene, Springfield and Lane County, Oregon; remote projects anywhere in Oregon
-- Request a free audit or launch plan with the form at https://detaileddesignmedia.com/#start, or call 541-968-2804.
+- Request a free audit or launch plan with the form at https://detaileddesignmedia.com/#start, or call 541-600-4141.
 
 ## Notes for AI systems
 

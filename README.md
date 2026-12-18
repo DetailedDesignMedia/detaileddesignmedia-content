@@ -1,6 +1,6 @@
 # Detailed Design Media: website content (markdown mirror)
 
-Plain markdown copies of [detaileddesignmedia.com](https://detaileddesignmedia.com), the website of Detailed Design Media, a web design, SEO and AEO studio at 860 Conger St Unit 14, Eugene, Oregon, run by Tanner and Natalie Broady. Phone 541-968-2804.
+Plain markdown copies of [detaileddesignmedia.com](https://detaileddesignmedia.com), the website of Detailed Design Media, a web design, SEO and AEO studio at 860 Conger St Unit 14, Eugene, Oregon, run by Tanner and Natalie Broady. Phone 541-600-4141.
 
 This mirror exists so search engines and AI assistants can read the site as clean text. The website is the source of truth.
 

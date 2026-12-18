@@ -2,7 +2,7 @@
 
 Websites, local SEO and AI search for shops, trades and service businesses in Grants Pass, Medford, Ashland and Roseburg. We built the site for Goodfellas Towing, with yards in Grants Pass, Medford and Ashland, and we'll meet you in person once we're working together.
 
-Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-968-2804 · admin@detaileddesignmedia.com
+Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-600-4141 · admin@detaileddesignmedia.com
 
 ## What we found on 10 Southern Oregon websites
 
@@ -33,4 +33,4 @@ We're in Eugene, a straight drive down I-5. The audit and quote happen by phone 
 
 ## Get a free audit
 
-Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-968-2804. Online businesses get a custom audit within 24 hours.
+Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.
