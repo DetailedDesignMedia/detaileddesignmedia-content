@@ -17,7 +17,7 @@ Here are nine of our builds, from a 24/7 tow company and a breakfast food truck 
 - **Tow My Truck** (tow request landing page, Lane County): a three-question picker for vehicle, location and urgency. https://towmytruck.com
 - **Kustom Auto Body** (collision repair, Eugene): a ground-up build for a family-owned body shop, with free estimate requests, a page on drivers' repair rights and a blog. https://kustomautobodyeugene.com
 - **La Bonita Brunch** (Mexican breakfast food truck, Redmond): a menu with real food photos, online ordering for pickup and delivery, live open-or-closed hours and a Spanish-language section for a family-run food truck. https://labonitabrunch.net
-- **Goodfellas Towing** (24/7 towing and recovery, Grants Pass, Medford and Ashland): a full rebuild for a three-yard Southern Oregon tow company, with a call-first homepage, a number for each yard and starting-at prices. https://goodfellastowing.com
+- **Goodfellas Towing** (24/7 towing and recovery, Grants Pass, Medford and Ashland): a full rebuild for a three-yard Southern Oregon tow company, with a call-first homepage, a number for each yard and starting-at prices. https://goodfellastowing.com · Case study: https://detaileddesignmedia.com/goodfellas-towing-case-study/
 - **Jamie Leigh Lorente** (author, filmmaker and educator): an author site for the memoir *My Three Fathers*, with workshops, mentorship, film work and one booking form for talks, book clubs and classes. https://jamielorente.com
 
 ## Web design, SEO and AEO services
