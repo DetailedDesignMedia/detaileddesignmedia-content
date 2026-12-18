@@ -66,4 +66,4 @@ If you only do three things this month, verify and complete your Google Business
 
 ---
 
-Detailed Design Media builds websites and does local SEO and AEO for businesses in Eugene, Oregon. Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-968-2804. Canonical version of this page: https://detaileddesignmedia.com/blog/local-seo-small-business/
+Detailed Design Media builds websites and does local SEO and AEO for businesses in Eugene, Oregon. Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Canonical version of this page: https://detaileddesignmedia.com/blog/local-seo-small-business/

@@ -62,4 +62,4 @@ Search Console is the scoreboard for your [local SEO](https://detaileddesignmedi
 
 ---
 
-Detailed Design Media builds websites and does local SEO and AEO for businesses in Eugene, Oregon. Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-968-2804. Canonical version of this page: https://detaileddesignmedia.com/blog/google-search-console-guide/
+Detailed Design Media builds websites and does local SEO and AEO for businesses in Eugene, Oregon. Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Canonical version of this page: https://detaileddesignmedia.com/blog/google-search-console-guide/
