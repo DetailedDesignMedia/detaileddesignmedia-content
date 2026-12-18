@@ -17,7 +17,6 @@ Last updated: December 2026
 - Services: custom websites, local SEO, answer engine optimization (AEO), online booking and payments, Google Ads management, hosting and care plans
 - Platforms: custom-coded WordPress themes; Squarespace when it fits the business
 - Ownership: clients own their domain, website and accounts
-- Track record: 15+ websites built
 - Entry offers: a free web presence audit (businesses already online) or a free launch plan (businesses not online yet)
 - Quotes: every project gets a fixed, written quote before any work starts
 - Service area: Eugene, Springfield and Lane County, Oregon; remote projects anywhere in Oregon
@@ -106,7 +105,7 @@ The client gets a fixed quote before work starts and sees the design before anyt
 
 Source: https://detaileddesignmedia.com/#work
 
-15+ websites built. Featured work:
+Featured work:
 
 - [Puddle Jumper Towing & Recovery](https://puddlejumpertowing.com): 24/7 towing and heavy recovery in Eugene. A ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery.
 - [Oregon Detail Co](https://oregondetail.com): auto detailing, ceramic coating and paint protection film in Eugene. The owners' own shop: service and ceramic coating pages, structured data, an llms.txt and a GitHub markdown mirror.
