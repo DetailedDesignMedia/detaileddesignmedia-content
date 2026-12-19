@@ -35,8 +35,8 @@ We start by looking at what your current account is actually doing.
 
 ## Guides on this topic
 
+- [Google Ads for local businesses: Search campaigns vs Performance Max](https://detaileddesignmedia.com/blog/google-ads-search-vs-performance-max/)
 - [Websites for emergency service businesses: what gets the phone to ring](https://detaileddesignmedia.com/blog/websites-for-emergency-service-businesses/)
-- [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/)
 
 ## Get a free audit
 

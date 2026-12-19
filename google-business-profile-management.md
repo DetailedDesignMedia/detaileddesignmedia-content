@@ -37,7 +37,7 @@ Most profiles need a one-time cleanup, then a little attention every week.
 
 - [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/)
 - [Why Google reviews matter, and how to get more of them](https://detaileddesignmedia.com/blog/why-google-reviews-matter/)
-- [NAP consistency: why your name, address and phone must match everywhere](https://detaileddesignmedia.com/blog/nap-consistency/)
+- [Which directories AI assistants cite when they recommend local businesses](https://detaileddesignmedia.com/blog/which-directories-ai-assistants-cite/)
 
 ## Get a free audit
 

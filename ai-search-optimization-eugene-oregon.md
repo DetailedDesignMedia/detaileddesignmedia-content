@@ -39,9 +39,9 @@ Three steps, starting with a free audit. You see exactly what the assistants say
 
 ## Guides on this topic
 
+- [Which directories AI assistants cite when they recommend local businesses](https://detaileddesignmedia.com/blog/which-directories-ai-assistants-cite/)
 - [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/)
 - [How to check if ChatGPT recommends your business](https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business/)
-- [Schema markup for local businesses, explained](https://detaileddesignmedia.com/blog/schema-markup-local-business/)
 
 ## Get a free audit
 

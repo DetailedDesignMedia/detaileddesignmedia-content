@@ -33,6 +33,7 @@ Care plans come with every site we build, and we can take over sites built by so
 
 ## Guides on this topic
 
+- [What website maintenance actually includes (and what happens without it)](https://detaileddesignmedia.com/blog/website-maintenance-what-it-includes/)
 - [12 questions to ask a web designer before you hire one](https://detaileddesignmedia.com/blog/questions-to-ask-a-web-designer/)
 - [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/)
 

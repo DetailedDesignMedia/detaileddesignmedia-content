@@ -39,8 +39,8 @@ A baseline at launch, fixes in order, then the same check every month so you can
 
 ## Guides on this topic
 
+- [Which directories AI assistants cite when they recommend local businesses](https://detaileddesignmedia.com/blog/which-directories-ai-assistants-cite/)
 - [How to check if ChatGPT recommends your business](https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business/)
-- [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/)
 - [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/)
 
 ## Get a free audit
