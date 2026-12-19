@@ -118,7 +118,7 @@ Source: https://detaileddesignmedia.com/#work
 
 Featured work:
 
-- [Puddle Jumper Towing & Recovery](https://puddlejumpertowing.com): 24/7 towing and heavy recovery in Eugene. A ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. Website score 48 to 98. Case study: https://detaileddesignmedia.com/puddle-jumper-towing-case-study/
+- [Puddle Jumper Towing & Recovery](https://puddlejumpertowing.com): 24/7 towing and heavy recovery in Eugene. A ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery.
 - [Oregon Detail Co](https://oregondetail.com): auto detailing, ceramic coating and paint protection film in Eugene. The owners' own shop: service and ceramic coating pages, structured data, an llms.txt and a GitHub markdown mirror.
 - [Oregon RV Spa](https://oregonrvspa.com): RV detailing and coatings in Eugene. A detailing menu priced by the foot, FAQ content, JSON-LD schema and a blog for RV owners.
 - [Bio-Synergy Environmental](https://biosynergyenvironmental.com): 24/7 spill and hazmat cleanup in Eugene. Moved off a GoDaddy site builder onto custom-coded WordPress, styled around the tree in its logo. Website score 34 to 95. Case study: https://detaileddesignmedia.com/bio-synergy-environmental-case-study/
