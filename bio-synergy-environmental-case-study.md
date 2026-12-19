@@ -6,10 +6,18 @@ Live site: https://biosynergyenvironmental.com
 
 ## The numbers, before and after
 
-The DDM 100-point website scorecard. The old GoDaddy builder site (December 11, 2026) was scored as a total only, so the area scores are for the new site.
+The DDM 100-point website scorecard, old GoDaddy builder site against the new one.
 
 - **Website score** (DDM scorecard, out of 100): 34 before, 95 after
-- **The new site today:** PageSpeed 100 on phones and desktop, 43 pages live. By area: name, address and phone 15/15, technical SEO 14/15, content 14/15, trust 13/15, schema 10/10, AI readiness 10/10, speed 10/10, tracking 9/10
+- **Phone, name and address** (Out of 15): 8/15 before, 15/15 after
+- **Technical SEO and indexing** (Out of 15): 5/15 before, 14/15 after
+- **Content and service pages** (Out of 15): 3/15 before, 14/15 after
+- **Trust and conversion** (Out of 15): 5/15 before, 13/15 after
+- **Structured data (schema)** (Out of 10): 3/10 before, 10/10 after
+- **AI readiness** (Out of 10): 1/10 before, 10/10 after
+- **Speed and code weight** (Out of 10): 5/10 before, 10/10 after
+- **Measurement and tracking** (Out of 10): 4/10 before, 9/10 after
+- **The new site today:** PageSpeed 100 on phones and desktop, 43 pages live
 
 ## What the rebuild covered
 
