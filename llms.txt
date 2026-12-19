@@ -57,7 +57,7 @@ Source: https://detaileddesignmedia.com/#services
 
 - Build a custom website: designed around the client's brand and hand-coded on WordPress or Squarespace. Fast on phones, with call buttons where customers look.
 - Rank in local search: service and city pages, Google Business Profile setup, directory listings and Google Search Console, so the business shows up in Google Maps and local results.
-- Get recommended by AI (answer engine optimization): local business schema, llms.txt, markdown mirrors and answer-ready pages, so ChatGPT, Gemini, Perplexity and Google AI Overviews can read, trust and cite the business.
+- Get recommended by AI (answer engine optimization): accurate listings, reviews, local business schema and answer-ready pages, so ChatGPT, Gemini, Perplexity and Google AI Overviews can read, trust and cite the business.
 - Track AI answers and backlinks: asks ChatGPT, Google AI Mode, Gemini and Bing the questions customers ask, records who they recommend and which sources they read, and compares the business's backlinks with two to four local competitors. Free baseline with every website build; monthly re-checks on the Growth plan. Details: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 - Take bookings and payments: online booking with Stripe checkout, quote forms and question-based landing pages that turn visits into jobs.
 - Keep the site running: managed hosting, SSL, backups, updates and a monthly report on calls, traffic and search rankings.
@@ -76,8 +76,8 @@ Free:
 
 Websites:
 
-- Launch website: from $3,500. 5 to 8 custom pages, local business schema, llms.txt, a Google Business Profile tune-up, analytics and a baseline AI visibility and backlink report.
-- Pro website: from $6,500. 10 to 25 pages with service and city pages, online booking or payments, a markdown mirror, review requests and a baseline AI visibility and backlink report.
+- Launch website: from $3,500. 5 to 8 custom pages, local business schema, a Google Business Profile tune-up, analytics and a baseline AI visibility and backlink report.
+- Pro website: from $6,500. 10 to 25 pages with service and city pages, online booking or payments, review requests and a baseline AI visibility and backlink report.
 - Landing page: from $1,200. One focused page for a service or campaign, such as a three-question quote picker.
 - Freelance web work and mentoring: $120/hour, one-hour minimum. Hourly help outside a project: one-off changes, fixes and small builds, or one-on-one coaching on a business's website, Google Business Profile and SEO.
 
@@ -155,10 +155,10 @@ Yes. Most sites are custom-coded WordPress themes, and Detailed Design Media als
 The client. The client owns the domain, website and accounts, whether the site is on WordPress or Squarespace.
 
 **What is llms.txt, and do I need one?**
-A plain-text file at the root of a website that tells AI assistants what the business does, what it costs and where to send people. Every Launch website includes one. Guide: https://detaileddesignmedia.com/blog/what-is-llms-txt/
+A plain-text file at the root of a website that tells AI assistants what the business does, what it costs and where to send people. It's an optional extra, not a ranking factor: Google says it doesn't use llms.txt for Search or its AI features. Launch websites include one because it's cheap to add. Guide: https://detaileddesignmedia.com/blog/what-is-llms-txt/
 
 **What is a markdown mirror?**
-A text-only copy of a website's pages that AI tools can read without menus and scripts. Pro websites include one. Guide: https://detaileddesignmedia.com/blog/markdown-mirrors/
+A text-only copy of a website's pages that AI tools can read without menus and scripts. Like llms.txt, it's an optional extra, not a ranking factor. Pro websites include one. Guide: https://detaileddesignmedia.com/blog/markdown-mirrors/
 
 **Can you help with my Google Business Profile?**
 Yes. Launch websites include a Google Business Profile tune-up, and the Growth plan includes regular profile posts and listing work. Guide: https://detaileddesignmedia.com/blog/google-business-profile-checklist/
@@ -208,7 +208,7 @@ Fill out the form at https://detaileddesignmedia.com/#start or call 541-600-4141
 ## Blog: guides on SEO and AEO for local businesses
 - [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/): How Google decides which local businesses show up, and the handful of things a small business can do about it, using Oregon Detail Co in Eugene as a working example. Markdown: https://detaileddesignmedia.com/blog/local-seo-small-business.md
 - [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/): Answer engine optimization explained in plain English: how ChatGPT, Gemini, Perplexity and Google AI Overviews pick which businesses to mention, and what a local business can do about it. Markdown: https://detaileddesignmedia.com/blog/what-is-aeo.md
-- [What is llms.txt, and does a local business need one?](https://detaileddesignmedia.com/blog/what-is-llms-txt/): llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, how Oregon Detail Co's is built, and how to add one to WordPress or Squarespace. Markdown: https://detaileddesignmedia.com/blog/what-is-llms-txt.md
+- [What is llms.txt, and does a local business need one?](https://detaileddesignmedia.com/blog/what-is-llms-txt/): llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, what it does and doesn't do, and how to add one to WordPress or Squarespace. Markdown: https://detaileddesignmedia.com/blog/what-is-llms-txt.md
 - [Schema markup for local businesses, explained](https://detaileddesignmedia.com/blog/schema-markup-local-business/): What schema markup is, which types a local business should use, and a look at the structured data behind oregondetail.com. Markdown: https://detaileddesignmedia.com/blog/schema-markup-local-business.md
 - [Markdown mirrors: a clean copy of your website for AI](https://detaileddesignmedia.com/blog/markdown-mirrors/): A markdown mirror is a text-only copy of your web pages that AI tools can read without wading through menus and scripts. Here's how Oregon Detail Co's mirror works and how to set one up. Markdown: https://detaileddesignmedia.com/blog/markdown-mirrors.md
 - [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/): A practical checklist for keeping a Google Business Profile healthy: verification, categories, hours, photos, posts and reviews, with examples from Oregon Detail Co in Eugene. Markdown: https://detaileddesignmedia.com/blog/google-business-profile-checklist.md

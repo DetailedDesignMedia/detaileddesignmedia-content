@@ -12,7 +12,7 @@ AI assistants don't pick businesses at random. They read Google Business Profile
 - **Get you onto the sites AI reads:** The directories, review sites and best-of lists that keep showing up in answers for your trade and town, claimed and filled out to match.
 - **Google Business Profile and reviews:** Google's AI leans on your profile and review count. We set it up or clean it up and give you a simple way to ask customers for reviews.
 - **Pages that answer, not just rank:** FAQ, pricing and service pages that state the facts plainly, so assistants quote you instead of guessing.
-- **Code AI can read:** Schema markup, an llms.txt file and a markdown mirror of your site, so assistants get your details straight from the source.
+- **Details AI can read:** Business schema and plain answers on your pages, so assistants get your hours, services and service area right.
 - **Re-test every month:** On the Growth plan we ask the same questions again each month, re-check your backlinks against your competitors and report where you're named and what changed.
 
 ## How AI search optimization works
@@ -20,7 +20,7 @@ AI assistants don't pick businesses at random. They read Google Business Profile
 Three steps, starting with a free audit. You see exactly what the assistants say about you today before you spend anything.
 
 1. **Free audit with an AI check:** We review your website and Google Business Profile and ask the AI assistants about your business. The report comes within 24 hours.
-2. **Fix the foundations:** Your Google Business Profile, reviews, listings, schema, llms.txt and the pages assistants need in order to recommend you.
+2. **Fix the foundations:** Your Google Business Profile, reviews, listings, schema and the pages assistants need in order to recommend you.
 3. **Re-test and grow:** We re-run the same questions every month, add pages and listings where you're missing, and report what moved.
 
 ## AI search optimization questions

@@ -11,7 +11,7 @@ Most customers find a local business on their phone, through Google or an AI ass
 - **Built for phones first:** Fast pages, a tap-to-call button and a clear first screen that says what you do and where.
 - **Pages for the searches you want:** A page for each main service and the towns you serve, planned around the searches your customers already make.
 - **A Google Business Profile that matches:** Your hours, categories, photos and site all saying the same thing, so Google trusts the listing.
-- **Ready for AI search:** Business schema, llms.txt and plain answers to common questions, so ChatGPT, Gemini and Google AI Mode can recommend you.
+- **Ready for AI search:** Accurate listings, business schema and plain answers to common questions, so ChatGPT, Gemini and Google AI Mode describe you correctly.
 - **Quotes, booking and payments:** Quote forms, online booking and Stripe checkout where your business needs them.
 - **You own everything:** Your domain, hosting and accounts are in your name. No contracts that hold your site hostage.
 

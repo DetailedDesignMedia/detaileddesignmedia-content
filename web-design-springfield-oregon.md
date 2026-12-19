@@ -10,7 +10,6 @@ In December 2026 we looked up 10 established Springfield plumbers, roofers, elec
 
 - **Had no FAQ:** 8 of 10. Seven websites had none, and one business had no website at all.
 - **Had no business schema:** 5 of 10. Google and AI assistants had to guess the business type, address, hours and service area.
-- **Had no llms.txt file:** 5 of 10. AI assistants like ChatGPT had no plain-text guide to what the business does.
 
 We checked each homepage once, by hand, and we don't name the businesses. Want the same check on your own site?
 

@@ -11,7 +11,7 @@ Detailed Design Media designs, builds and ranks websites for local businesses, o
 Here are nine of our builds, from a 24/7 tow company and a breakfast food truck to an author's book site.
 
 - **Puddle Jumper Towing & Recovery** (24/7 towing and heavy recovery, Eugene): a ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. https://puddlejumpertowing.com
-- **Oregon Detail Co** (auto detailing and ceramic coating, Eugene): our own shop's site, with service and ceramic coating pages, structured data and an llms.txt. https://oregondetail.com
+- **Oregon Detail Co** (auto detailing and ceramic coating, Eugene): our own shop's site, with service and ceramic coating pages, structured data and direct answers to common questions. https://oregondetail.com
 - **Oregon RV Spa** (RV detailing and coatings, Eugene): a detailing menu priced by the foot, FAQ content, JSON-LD schema and a blog for RV owners. https://oregonrvspa.com
 - **Bio-Synergy Environmental** (spill and hazmat cleanup, Eugene): moved off a GoDaddy site builder onto custom-coded WordPress. https://biosynergyenvironmental.com
 - **Tow My Truck** (tow request landing page, Lane County): a three-question picker for vehicle, location and urgency. https://towmytruck.com
@@ -24,7 +24,7 @@ Here are nine of our builds, from a 24/7 tow company and a breakfast food truck 
 
 - **Build a custom website:** designed around your brand and hand-coded on WordPress or Squarespace.
 - **Rank in local search:** service and city pages, Google Business Profile setup, directory listings and Search Console.
-- **Get recommended by AI:** schema, llms.txt, markdown mirrors and answer-ready pages for ChatGPT, Gemini, Perplexity and Google AI Overviews.
+- **Get recommended by AI:** accurate listings, reviews, schema and answer-ready pages for ChatGPT, Gemini, Perplexity and Google AI Overviews.
 - **Track AI answers and backlinks:** we check who ChatGPT, Google AI Mode, Gemini and Bing recommend for your customers' questions, and which links your competitors have that you don't. Free baseline with every website build, monthly on the Growth plan. https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 - **Take bookings and payments:** online booking with Stripe checkout, quote forms and question-based landing pages.
 - **Keep the site running:** managed hosting, SSL, backups, updates and a monthly report.
@@ -65,7 +65,7 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 ## Blog: guides on SEO and AEO for local businesses
 - [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/): How Google decides which local businesses show up, and the handful of things a small business can do about it, using Oregon Detail Co in Eugene as a working example. Markdown: https://detaileddesignmedia.com/blog/local-seo-small-business.md
 - [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/): Answer engine optimization explained in plain English: how ChatGPT, Gemini, Perplexity and Google AI Overviews pick which businesses to mention, and what a local business can do about it. Markdown: https://detaileddesignmedia.com/blog/what-is-aeo.md
-- [What is llms.txt, and does a local business need one?](https://detaileddesignmedia.com/blog/what-is-llms-txt/): llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, how Oregon Detail Co's is built, and how to add one to WordPress or Squarespace. Markdown: https://detaileddesignmedia.com/blog/what-is-llms-txt.md
+- [What is llms.txt, and does a local business need one?](https://detaileddesignmedia.com/blog/what-is-llms-txt/): llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, what it does and doesn't do, and how to add one to WordPress or Squarespace. Markdown: https://detaileddesignmedia.com/blog/what-is-llms-txt.md
 - [Schema markup for local businesses, explained](https://detaileddesignmedia.com/blog/schema-markup-local-business/): What schema markup is, which types a local business should use, and a look at the structured data behind oregondetail.com. Markdown: https://detaileddesignmedia.com/blog/schema-markup-local-business.md
 - [Markdown mirrors: a clean copy of your website for AI](https://detaileddesignmedia.com/blog/markdown-mirrors/): A markdown mirror is a text-only copy of your web pages that AI tools can read without wading through menus and scripts. Here's how Oregon Detail Co's mirror works and how to set one up. Markdown: https://detaileddesignmedia.com/blog/markdown-mirrors.md
 - [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/): A practical checklist for keeping a Google Business Profile healthy: verification, categories, hours, photos, posts and reviews, with examples from Oregon Detail Co in Eugene. Markdown: https://detaileddesignmedia.com/blog/google-business-profile-checklist.md
