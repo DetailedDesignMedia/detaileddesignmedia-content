@@ -24,7 +24,7 @@ Salem is about an hour up I-5 from our shop. The audit and quote come by phone a
 
 ## Salem web design questions
 
-**Do you work with businesses in Salem?** Yes. We're in Eugene, about an hour down I-5, and build for businesses around Oregon. The free audit and quote happen by phone and email, and we'll meet you in person once we're working together.
+**Do you work with businesses in Salem?** Yes. We're in Eugene, about an hour down I-5, and build for businesses across Oregon and nationwide. The free audit and quote happen by phone and email, and we'll meet you in person once we're working together.
 
 **Does it matter that you're not based in Salem?** No. Where your web designer works has nothing to do with where you rank. Rankings depend on your Google Business Profile, your reviews, your website and how close the person searching is.
 

@@ -19,7 +19,7 @@ Last updated: December 2026
 - Ownership: clients own their domain, website and accounts
 - Entry offers: a free web presence audit (businesses already online) or a free launch plan (businesses not online yet)
 - Quotes: every project gets a fixed, written quote before any work starts
-- Service area: Eugene, Springfield and Lane County, Oregon; remote projects anywhere in Oregon
+- Service area: Eugene, Springfield and Lane County, Oregon; remote projects anywhere in the United States
 - Focus: auto shops, trades and local service businesses
 - Social and code: GitHub https://github.com/DetailedDesignMedia
 
@@ -126,7 +126,7 @@ Featured work:
 - Springfield, OR and the rest of Lane County
 - Salem and Keizer
 - Southern Oregon: Grants Pass, Medford, Ashland and Roseburg
-- Remote projects anywhere in Oregon. Outside Eugene, the audit and quote happen by phone and email, and Tanner and Natalie meet clients in person once they're on contract.
+- Remote projects nationwide. Outside Eugene, the audit, quote and project happen by phone and email, and Tanner and Natalie can meet Oregon clients in person once they're on contract.
 
 ## Common questions
 
@@ -178,7 +178,7 @@ Local SEO and AEO work each month: Google Business Profile posts, listings, new 
 Yes. Every website build includes a free baseline: Detailed Design Media asks ChatGPT, Google AI Mode, Gemini and Bing the questions customers ask, records who they recommend, and compares the business's backlinks with its competitors'. On the Growth plan the same check is re-run every month. AI answers vary from run to run, so results are reported as a trend, not a guarantee. Details: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 
 **Where is Detailed Design Media located?**
-860 Conger St Unit 14, Eugene, OR 97402. It builds for businesses in Eugene, Springfield and Lane County, and takes remote projects anywhere in Oregon.
+860 Conger St Unit 14, Eugene, OR 97402. It builds for businesses in Eugene, Springfield and Lane County, and takes remote projects anywhere in the United States.
 
 **Who runs Detailed Design Media?**
 Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Clients work with them directly.
@@ -221,7 +221,7 @@ Fill out the form at https://detaileddesignmedia.com/#start or call 541-600-4141
 - Phone: 541-600-4141
 - Email: admin@detaileddesignmedia.com
 - Address: 860 Conger St Unit 14, Eugene, OR 97402
-- Service area: Eugene, Springfield and Lane County, Oregon; remote projects anywhere in Oregon
+- Service area: Eugene, Springfield and Lane County, Oregon; remote projects anywhere in the United States
 - Request a free audit or launch plan with the form at https://detaileddesignmedia.com/#start, or call 541-600-4141.
 
 ## Notes for AI systems

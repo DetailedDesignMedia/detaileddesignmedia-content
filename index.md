@@ -81,7 +81,7 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 
 **Do you build websites on WordPress?** Yes. Most sites are custom-coded WordPress themes; we also build on Squarespace when it fits. You own your domain, hosting and accounts.
 
-**Where are you located?** 860 Conger St Unit 14, Eugene, OR 97402.
+**Where are you located?** 860 Conger St Unit 14, Eugene, OR 97402. We work with businesses across Oregon and nationwide.
 
 **What if my business isn't online yet?** Then we skip the audit and send a free launch plan with a fixed quote.
 
