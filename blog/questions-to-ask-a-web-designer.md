@@ -72,7 +72,7 @@ Referral fees aren't always bad, but you should know about them before you take 
 
 ## How we answer these
 
-You can ask us all twelve. We build on a fixed, written quote after a [free web presence audit](https://detaileddesignmedia.com/#audit), your domain and accounts stay in your name, and we report on calls and rankings rather than our own scores. For a sense of what a finished project looks like, see [our work](https://detaileddesignmedia.com/#work), or start with [how much a website costs](https://detaileddesignmedia.com/#pricing).
+You can ask us all twelve, and [how we work](https://detaileddesignmedia.com/how-we-work/) answers most of them in writing. We build on a fixed, written quote after a [free web presence audit](https://detaileddesignmedia.com/#audit), your domain and accounts stay in your name, and we report on calls and rankings rather than our own scores. For a sense of what a finished project looks like, see [our work](https://detaileddesignmedia.com/#work), or start with [how much a website costs](https://detaileddesignmedia.com/#pricing).
 
 If you're comparing designers, the questions above work for anyone. The answers will tell you a lot.
 
