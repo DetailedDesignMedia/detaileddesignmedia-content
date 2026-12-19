@@ -10,10 +10,10 @@ Detailed Design Media designs, builds and ranks websites for local businesses, o
 
 Here are nine of our builds, from a 24/7 tow company and a breakfast food truck to an author's book site.
 
-- **Puddle Jumper Towing & Recovery** (24/7 towing and heavy recovery, Eugene): a ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. https://puddlejumpertowing.com
+- **Puddle Jumper Towing & Recovery** (24/7 towing and heavy recovery, Eugene): a ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. https://puddlejumpertowing.com · Case study: https://detaileddesignmedia.com/puddle-jumper-towing-case-study/
 - **Oregon Detail Co** (auto detailing and ceramic coating, Eugene): our own shop's site, with service and ceramic coating pages, structured data and direct answers to common questions. https://oregondetail.com
 - **Oregon RV Spa** (RV detailing and coatings, Eugene): a detailing menu priced by the foot, FAQ content, JSON-LD schema and a blog for RV owners. https://oregonrvspa.com
-- **Bio-Synergy Environmental** (spill and hazmat cleanup, Eugene): moved off a GoDaddy site builder onto custom-coded WordPress. https://biosynergyenvironmental.com
+- **Bio-Synergy Environmental** (spill and hazmat cleanup, Eugene): moved off a GoDaddy site builder onto custom-coded WordPress. https://biosynergyenvironmental.com · Case study: https://detaileddesignmedia.com/bio-synergy-environmental-case-study/
 - **Tow My Truck** (tow request landing page, Lane County): a three-question picker for vehicle, location and urgency. https://towmytruck.com
 - **Kustom Auto Body** (collision repair, Eugene): a ground-up build for a family-owned body shop, with free estimate requests, a page on drivers' repair rights and a blog. https://kustomautobodyeugene.com
 - **La Bonita Brunch** (Mexican breakfast food truck, Redmond): a menu with real food photos, online ordering for pickup and delivery, live open-or-closed hours and a Spanish-language section for a family-run food truck. https://labonitabrunch.net
