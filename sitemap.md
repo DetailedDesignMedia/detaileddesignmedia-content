@@ -29,6 +29,7 @@ Every page on detaileddesignmedia.com.
 ## Our work
 
 - [Goodfellas Towing website rebuild](https://detaileddesignmedia.com/goodfellas-towing-case-study/)
+- [Puddle Jumper Towing website rebuild](https://detaileddesignmedia.com/puddle-jumper-towing-case-study/)
 - [Bio-Synergy Environmental website rebuild](https://detaileddesignmedia.com/bio-synergy-environmental-case-study/)
 
 ## Guides

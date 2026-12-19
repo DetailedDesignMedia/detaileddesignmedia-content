@@ -10,7 +10,7 @@ Detailed Design Media designs, builds and ranks websites for local businesses, o
 
 Here are nine of our builds, from a 24/7 tow company and a breakfast food truck to an author's book site.
 
-- **Puddle Jumper Towing & Recovery** (24/7 towing and heavy recovery, Eugene): a ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. https://puddlejumpertowing.com
+- **Puddle Jumper Towing & Recovery** (24/7 towing and heavy recovery, Eugene): a ground-up WordPress rebuild with online tow booking, flat-rate zones and Stripe checkout for standard tows, and quote forms for heavy recovery. https://puddlejumpertowing.com · Case study: https://detaileddesignmedia.com/puddle-jumper-towing-case-study/
 - **Oregon Detail Co** (auto detailing and ceramic coating, Eugene): our own shop's site, with service and ceramic coating pages, structured data and direct answers to common questions. https://oregondetail.com
 - **Oregon RV Spa** (RV detailing and coatings, Eugene): a detailing menu priced by the foot, FAQ content, JSON-LD schema and a blog for RV owners. https://oregonrvspa.com
 - **Bio-Synergy Environmental** (spill and hazmat cleanup, Eugene): moved off a GoDaddy site builder onto custom-coded WordPress. https://biosynergyenvironmental.com · Case study: https://detaileddesignmedia.com/bio-synergy-environmental-case-study/
