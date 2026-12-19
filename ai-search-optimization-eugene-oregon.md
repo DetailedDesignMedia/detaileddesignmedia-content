@@ -13,7 +13,7 @@ AI assistants don't pick businesses at random. They read Google Business Profile
 - **Google Business Profile and reviews:** Google's AI leans on your profile and review count. We set it up or clean it up and give you a simple way to ask customers for reviews.
 - **Pages that answer, not just rank:** FAQ, pricing and service pages that state the facts plainly, so assistants quote you instead of guessing.
 - **Code AI can read:** Schema markup, an llms.txt file and a markdown mirror of your site, so assistants get your details straight from the source.
-- **Re-test every month:** On the Growth plan we ask the same questions again each month and report where you're named and what changed.
+- **Re-test every month:** On the Growth plan we ask the same questions again each month, re-check your backlinks against your competitors and report where you're named and what changed.
 
 ## How AI search optimization works
 
@@ -33,7 +33,7 @@ Three steps, starting with a free audit. You see exactly what the assistants say
 
 **Can you guarantee ChatGPT will recommend us?** No, and be wary of anyone who does. AI answers change from day to day and person to person. We work on the signals the assistants rely on and show you the results every month.
 
-**How much does it cost?** The audit is free. The Growth plan, which covers Google Business Profile posts, listing work, new pages and monthly AI tracking, starts at $900 a month. One-off fixes are $120 an hour, and new websites start at $3,500.
+**How much does it cost?** The audit is free. The Growth plan, which covers Google Business Profile posts, listing work, new pages and monthly AI visibility and backlink tracking, starts at $900 a month. Every website we build comes with a free baseline check. One-off fixes are $120 an hour, and new websites start at $3,500.
 
 **Do you work outside Eugene?** Yes. We work with businesses in Springfield, Salem and Southern Oregon too. The audit and quote happen by phone and email, and we meet in person once we're working together.
 

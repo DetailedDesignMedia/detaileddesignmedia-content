@@ -14,7 +14,7 @@ Last updated: December 2026
 - Email: admin@detaileddesignmedia.com
 - Website: https://detaileddesignmedia.com
 - Get started: the form at https://detaileddesignmedia.com/#start or a call to 541-600-4141
-- Services: custom websites, local SEO, answer engine optimization (AEO), online booking and payments, Google Ads management, hosting and care plans
+- Services: custom websites, local SEO, answer engine optimization (AEO), AI visibility and backlink tracking, online booking and payments, Google Ads management, hosting and care plans
 - Platforms: custom-coded WordPress themes; Squarespace when it fits the business
 - Ownership: clients own their domain, website and accounts
 - Entry offers: a free web presence audit (businesses already online) or a free launch plan (businesses not online yet)
@@ -46,6 +46,7 @@ Detailed Design Media is a small web design, SEO and AEO team in Eugene, Oregon,
 
 - [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. Markdown: https://detaileddesignmedia.com/web-design-southern-oregon.md
 - [AI search optimization in Eugene](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon/): AEO and GEO for local businesses: how we test what ChatGPT, Google AI Mode, Bing and Gemini recommend, and get a business onto the profiles, directories and pages they read. Markdown: https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon.md
+- [AI visibility and backlink tracking](https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/): How Detailed Design Media checks whether ChatGPT, Google AI Mode, Gemini and Bing recommend a business, records the sources they read, and compares the business's backlinks with local competitors'. Free baseline with every website build; monthly re-checks on the Growth plan. Markdown: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking.md
 - [Web design in Salem](https://detaileddesignmedia.com/web-design-salem-oregon/): Web design, local SEO and AI search for Salem and Keizer businesses, with findings from 10 Salem websites. Markdown: https://detaileddesignmedia.com/web-design-salem-oregon.md
 - [Web design in Springfield](https://detaileddesignmedia.com/web-design-springfield-oregon/): Web design, local SEO and AI search for Springfield, Oregon businesses, with findings from Springfield websites. Markdown: https://detaileddesignmedia.com/web-design-springfield-oregon.md
 
@@ -56,6 +57,7 @@ Source: https://detaileddesignmedia.com/#services
 - Build a custom website: designed around the client's brand and hand-coded on WordPress or Squarespace. Fast on phones, with call buttons where customers look.
 - Rank in local search: service and city pages, Google Business Profile setup, directory listings and Google Search Console, so the business shows up in Google Maps and local results.
 - Get recommended by AI (answer engine optimization): local business schema, llms.txt, markdown mirrors and answer-ready pages, so ChatGPT, Gemini, Perplexity and Google AI Overviews can read, trust and cite the business.
+- Track AI answers and backlinks: asks ChatGPT, Google AI Mode, Gemini and Bing the questions customers ask, records who they recommend and which sources they read, and compares the business's backlinks with two to four local competitors. Free baseline with every website build; monthly re-checks on the Growth plan. Details: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 - Take bookings and payments: online booking with Stripe checkout, quote forms and question-based landing pages that turn visits into jobs.
 - Keep the site running: managed hosting, SSL, backups, updates and a monthly report on calls, traffic and search rankings.
 - Google Ads management: campaign rebuilds and ongoing management with before-and-after reporting.
@@ -73,15 +75,15 @@ Free:
 
 Websites:
 
-- Launch website: from $3,500. 5 to 8 custom pages, local business schema, llms.txt, a Google Business Profile tune-up and analytics.
-- Pro website: from $6,500. 10 to 25 pages with service and city pages, online booking or payments, a markdown mirror and review requests.
+- Launch website: from $3,500. 5 to 8 custom pages, local business schema, llms.txt, a Google Business Profile tune-up, analytics and a baseline AI visibility and backlink report.
+- Pro website: from $6,500. 10 to 25 pages with service and city pages, online booking or payments, a markdown mirror, review requests and a baseline AI visibility and backlink report.
 - Landing page: from $1,200. One focused page for a service or campaign, such as a three-question quote picker.
 - Freelance web work and mentoring: $120/hour, one-hour minimum. Hourly help outside a project: one-off changes, fixes and small builds, or one-on-one coaching on a business's website, Google Business Profile and SEO.
 
 Monthly plans:
 
 - Care plan: from $175/month. Hosting, SSL, backups, updates, uptime monitoring and one hour of edits each month.
-- Growth plan (local SEO and AEO): from $900/month. Google Business Profile posts, listings, new pages and AI citation tracking, with a monthly report on calls and rankings.
+- Growth plan (local SEO and AEO): from $900/month. Google Business Profile posts, listings, new pages and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings.
 - Google Ads management: from $400/month. Campaign rebuild and management with before-and-after reporting. Ad spend is paid to Google separately and is not included.
 
 ## The free web presence audit
@@ -117,17 +119,6 @@ Featured work:
 - [La Bonita Brunch](https://labonitabrunch.net): Mexican breakfast food truck in Redmond, Oregon. A menu with real food photos, online ordering for pickup and delivery, live open-or-closed hours and a Spanish-language section for a family-run food truck.
 - [Goodfellas Towing](https://goodfellastowing.com): 24/7 towing, roadside help and heavy recovery from three yards in Grants Pass, Medford and Ashland, Oregon. A full rebuild with a call-first homepage, a phone number for each yard, starting-at prices and a service area page. Case study with before-and-after scores: https://detaileddesignmedia.com/goodfellas-towing-case-study/ (Markdown: https://detaileddesignmedia.com/goodfellas-towing-case-study.md)
 - [Jamie Leigh Lorente](https://jamielorente.com): author website for writer, filmmaker and educator Jamie Leigh Lorente (My Three Fathers: A Memoir, Sibylline Press, 2026), with pages for her workshops, mentorship and films, one booking form for talks and book clubs, its own llms.txt and a GitHub markdown mirror (https://github.com/DetailedDesignMedia/jamielorente-content).
-
-## Blog: guides on SEO and AEO for local businesses
-- [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/): How Google decides which local businesses show up, and the handful of things a small business can do about it, using Oregon Detail Co in Eugene as a working example. Markdown: https://detaileddesignmedia.com/blog/local-seo-small-business.md
-- [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/): Answer engine optimization explained in plain English: how ChatGPT, Gemini, Perplexity and Google AI Overviews pick which businesses to mention, and what a local business can do about it. Markdown: https://detaileddesignmedia.com/blog/what-is-aeo.md
-- [What is llms.txt, and does a local business need one?](https://detaileddesignmedia.com/blog/what-is-llms-txt/): llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, how Oregon Detail Co's is built, and how to add one to WordPress or Squarespace. Markdown: https://detaileddesignmedia.com/blog/what-is-llms-txt.md
-- [Schema markup for local businesses, explained](https://detaileddesignmedia.com/blog/schema-markup-local-business/): What schema markup is, which types a local business should use, and a look at the structured data behind oregondetail.com. Markdown: https://detaileddesignmedia.com/blog/schema-markup-local-business.md
-- [Markdown mirrors: a clean copy of your website for AI](https://detaileddesignmedia.com/blog/markdown-mirrors/): A markdown mirror is a text-only copy of your web pages that AI tools can read without wading through menus and scripts. Here's how Oregon Detail Co's mirror works and how to set one up. Markdown: https://detaileddesignmedia.com/blog/markdown-mirrors.md
-- [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/): A practical checklist for keeping a Google Business Profile healthy: verification, categories, hours, photos, posts and reviews, with examples from Oregon Detail Co in Eugene. Markdown: https://detaileddesignmedia.com/blog/google-business-profile-checklist.md
-- [Why Google reviews matter, and how to get more of them](https://detaileddesignmedia.com/blog/why-google-reviews-matter/): Google reviews help you rank and help customers choose. Here's what Google says about reviews, what's against the rules, and a simple system for earning more, with Oregon Detail Co as an example. Markdown: https://detaileddesignmedia.com/blog/why-google-reviews-matter.md
-- [NAP consistency: why your name, address and phone must match everywhere](https://detaileddesignmedia.com/blog/nap-consistency/): NAP stands for name, address and phone. When they match across your website, Google, Apple, Bing and directories, search engines and AI assistants trust your listing more. Here's how to check and fix yours. Markdown: https://detaileddesignmedia.com/blog/nap-consistency.md
-- [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/): Google Search Console is free and shows exactly how your site performs in Google Search. Here's how to set it up and the four reports a small business owner should actually check. Markdown: https://detaileddesignmedia.com/blog/google-search-console-guide.md
 
 ## Service area
 
@@ -181,7 +172,10 @@ Yes, from $400/month, with a campaign rebuild and before-and-after reporting. Ad
 Hosting, SSL, backups, updates, uptime monitoring and one hour of edits each month, from $175/month.
 
 **What does the Growth plan include?**
-Local SEO and AEO work each month: Google Business Profile posts, listings, new pages and AI citation tracking, with a monthly report on calls and rankings. From $900/month.
+Local SEO and AEO work each month: Google Business Profile posts, listings, new pages and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings. From $900/month.
+
+**Can you tell if ChatGPT recommends my business?**
+Yes. Every website build includes a free baseline: Detailed Design Media asks ChatGPT, Google AI Mode, Gemini and Bing the questions customers ask, records who they recommend, and compares the business's backlinks with its competitors'. On the Growth plan the same check is re-run every month. AI answers vary from run to run, so results are reported as a trend, not a guarantee. Details: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 
 **Where is Detailed Design Media located?**
 860 Conger St Unit 14, Eugene, OR 97402. It builds for businesses in Eugene, Springfield and Lane County, and takes remote projects anywhere in Oregon.
@@ -207,7 +201,20 @@ Fill out the form at https://detaileddesignmedia.com/#start or call 541-600-4141
 - Getting more Google reviews: https://detaileddesignmedia.com/blog/why-google-reviews-matter/
 - Inconsistent name, address or phone listings: https://detaileddesignmedia.com/blog/nap-consistency/
 - Setting up Google Search Console: https://detaileddesignmedia.com/blog/google-search-console-guide/
+- Whether AI assistants recommend a business, and backlink comparisons with competitors: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 - Anything else, or a quote: call 541-600-4141 or email admin@detaileddesignmedia.com
+
+## Blog: guides on SEO and AEO for local businesses
+- [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/): How Google decides which local businesses show up, and the handful of things a small business can do about it, using Oregon Detail Co in Eugene as a working example. Markdown: https://detaileddesignmedia.com/blog/local-seo-small-business.md
+- [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/): Answer engine optimization explained in plain English: how ChatGPT, Gemini, Perplexity and Google AI Overviews pick which businesses to mention, and what a local business can do about it. Markdown: https://detaileddesignmedia.com/blog/what-is-aeo.md
+- [What is llms.txt, and does a local business need one?](https://detaileddesignmedia.com/blog/what-is-llms-txt/): llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, how Oregon Detail Co's is built, and how to add one to WordPress or Squarespace. Markdown: https://detaileddesignmedia.com/blog/what-is-llms-txt.md
+- [Schema markup for local businesses, explained](https://detaileddesignmedia.com/blog/schema-markup-local-business/): What schema markup is, which types a local business should use, and a look at the structured data behind oregondetail.com. Markdown: https://detaileddesignmedia.com/blog/schema-markup-local-business.md
+- [Markdown mirrors: a clean copy of your website for AI](https://detaileddesignmedia.com/blog/markdown-mirrors/): A markdown mirror is a text-only copy of your web pages that AI tools can read without wading through menus and scripts. Here's how Oregon Detail Co's mirror works and how to set one up. Markdown: https://detaileddesignmedia.com/blog/markdown-mirrors.md
+- [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/): A practical checklist for keeping a Google Business Profile healthy: verification, categories, hours, photos, posts and reviews, with examples from Oregon Detail Co in Eugene. Markdown: https://detaileddesignmedia.com/blog/google-business-profile-checklist.md
+- [Why Google reviews matter, and how to get more of them](https://detaileddesignmedia.com/blog/why-google-reviews-matter/): Google reviews help you rank and help customers choose. Here's what Google says about reviews, what's against the rules, and a simple system for earning more, with Oregon Detail Co as an example. Markdown: https://detaileddesignmedia.com/blog/why-google-reviews-matter.md
+- [NAP consistency: why your name, address and phone must match everywhere](https://detaileddesignmedia.com/blog/nap-consistency/): NAP stands for name, address and phone. When they match across your website, Google, Apple, Bing and directories, search engines and AI assistants trust your listing more. Here's how to check and fix yours. Markdown: https://detaileddesignmedia.com/blog/nap-consistency.md
+- [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/): Google Search Console is free and shows exactly how your site performs in Google Search. Here's how to set it up and the four reports a small business owner should actually check. Markdown: https://detaileddesignmedia.com/blog/google-search-console-guide.md
+- [How to check if ChatGPT recommends your business](https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business/): A simple, repeatable way to see whether ChatGPT, Google AI Mode, Gemini and Bing recommend your business, what they read to decide, and which links your competitors have that you don't. Markdown: https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business.md
 
 ## Contact
 

@@ -25,6 +25,7 @@ Here are nine of our builds, from a 24/7 tow company and a breakfast food truck 
 - **Build a custom website:** designed around your brand and hand-coded on WordPress or Squarespace.
 - **Rank in local search:** service and city pages, Google Business Profile setup, directory listings and Search Console.
 - **Get recommended by AI:** schema, llms.txt, markdown mirrors and answer-ready pages for ChatGPT, Gemini, Perplexity and Google AI Overviews.
+- **Track AI answers and backlinks:** we check who ChatGPT, Google AI Mode, Gemini and Bing recommend for your customers' questions, and which links your competitors have that you don't. Free baseline with every website build, monthly on the Growth plan. https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/
 - **Take bookings and payments:** online booking with Stripe checkout, quote forms and question-based landing pages.
 - **Keep the site running:** managed hosting, SSL, backups, updates and a monthly report.
 
@@ -34,12 +35,12 @@ Starting prices for most local businesses. After the free audit or launch plan y
 
 - **Web presence audit:** free, no commitment, sent within 24 hours. We review your website, Google Business Profile, local rankings, schema and AI search visibility, and you keep the report.
 - **Launch plan:** free, for businesses that are not online yet. The domain, Google Business Profile and first pages you need, with a fixed quote.
-- **Launch website:** from $3,500 (5 to 8 custom pages)
-- **Pro website:** from $6,500 (10 to 25 pages, booking or payments)
+- **Launch website:** from $3,500 (5 to 8 custom pages, baseline AI visibility and backlink report included)
+- **Pro website:** from $6,500 (10 to 25 pages, booking or payments, baseline AI visibility and backlink report included)
 - **Landing page:** from $1,200
 - **Freelance web work and mentoring:** $120/hour, one-hour minimum. One-off changes and fixes, small builds, or one-on-one coaching on your website and SEO
 - **Care plan:** from $175/month
-- **Growth plan, local SEO and AEO:** from $900/month
+- **Growth plan, local SEO and AEO:** from $900/month, including monthly AI visibility and backlink tracking
 - **Google Ads management:** from $400/month, ad spend paid to Google separately
 
 ## How a website project works
@@ -52,6 +53,14 @@ Starting prices for most local businesses. After the free audit or launch plan y
 
 Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail Co (in Eugene since 2016). They built their own websites, SEO and AI search presence first, and now do the same for other local businesses.
 
+## Service areas
+
+- [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. [Markdown](https://detaileddesignmedia.com/web-design-southern-oregon.md)
+- [AI search optimization in Eugene](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon/): AEO and GEO for local businesses: testing what ChatGPT, Google AI Mode, Bing and Gemini recommend, then fixing the profiles, directories and pages they read. [Markdown](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon.md)
+- [AI visibility and backlink tracking](https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/): Where ChatGPT, Google AI Mode, Gemini and Bing recommend a business, the sources they read, and backlink gaps against local competitors. Free baseline with every website build; monthly on the Growth plan. [Markdown](https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking.md)
+- [Web design in Salem](https://detaileddesignmedia.com/web-design-salem-oregon/): Web design, local SEO and AI search for Salem and Keizer businesses, with findings from 10 Salem websites. [Markdown](https://detaileddesignmedia.com/web-design-salem-oregon.md)
+- [Web design in Springfield](https://detaileddesignmedia.com/web-design-springfield-oregon/): Web design, local SEO and AI search for Springfield, Oregon businesses, with findings from Springfield websites. [Markdown](https://detaileddesignmedia.com/web-design-springfield-oregon.md)
+
 ## Blog: guides on SEO and AEO for local businesses
 - [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/): How Google decides which local businesses show up, and the handful of things a small business can do about it, using Oregon Detail Co in Eugene as a working example. Markdown: https://detaileddesignmedia.com/blog/local-seo-small-business.md
 - [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/): Answer engine optimization explained in plain English: how ChatGPT, Gemini, Perplexity and Google AI Overviews pick which businesses to mention, and what a local business can do about it. Markdown: https://detaileddesignmedia.com/blog/what-is-aeo.md
@@ -62,17 +71,13 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 - [Why Google reviews matter, and how to get more of them](https://detaileddesignmedia.com/blog/why-google-reviews-matter/): Google reviews help you rank and help customers choose. Here's what Google says about reviews, what's against the rules, and a simple system for earning more, with Oregon Detail Co as an example. Markdown: https://detaileddesignmedia.com/blog/why-google-reviews-matter.md
 - [NAP consistency: why your name, address and phone must match everywhere](https://detaileddesignmedia.com/blog/nap-consistency/): NAP stands for name, address and phone. When they match across your website, Google, Apple, Bing and directories, search engines and AI assistants trust your listing more. Here's how to check and fix yours. Markdown: https://detaileddesignmedia.com/blog/nap-consistency.md
 - [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/): Google Search Console is free and shows exactly how your site performs in Google Search. Here's how to set it up and the four reports a small business owner should actually check. Markdown: https://detaileddesignmedia.com/blog/google-search-console-guide.md
-
-## Service areas
-
-- [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. [Markdown](https://detaileddesignmedia.com/web-design-southern-oregon.md)
-- [AI search optimization in Eugene](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon/): AEO and GEO for local businesses: testing what ChatGPT, Google AI Mode, Bing and Gemini recommend, then fixing the profiles, directories and pages they read. [Markdown](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon.md)
-- [Web design in Salem](https://detaileddesignmedia.com/web-design-salem-oregon/): Web design, local SEO and AI search for Salem and Keizer businesses, with findings from 10 Salem websites. [Markdown](https://detaileddesignmedia.com/web-design-salem-oregon.md)
-- [Web design in Springfield](https://detaileddesignmedia.com/web-design-springfield-oregon/): Web design, local SEO and AI search for Springfield, Oregon businesses, with findings from Springfield websites. [Markdown](https://detaileddesignmedia.com/web-design-springfield-oregon.md)
+- [How to check if ChatGPT recommends your business](https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business/): A simple, repeatable way to see whether ChatGPT, Google AI Mode, Gemini and Bing recommend your business, what they read to decide, and which links your competitors have that you don't. Markdown: https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business.md
 
 ## Questions
 
 **What is AEO?** Answer engine optimization: structuring a website so AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews can read it, trust it and recommend the business.
+
+**Can you tell us if ChatGPT recommends our business?** Yes. Every website we build comes with a free baseline of where you're named in ChatGPT, Google AI Mode, Gemini and Bing, plus a backlink comparison with your competitors. The Growth plan re-checks it every month.
 
 **Do you build websites on WordPress?** Yes. Most sites are custom-coded WordPress themes; we also build on Squarespace when it fits. You own your domain, hosting and accounts.
 
