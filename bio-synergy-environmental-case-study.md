@@ -9,6 +9,8 @@ Live site: https://biosynergyenvironmental.com
 The DDM 100-point website scorecard, old GoDaddy builder site against the new one.
 
 - **Website score** (DDM scorecard, out of 100): 34 before, 95 after
+- **Full page load** (Desktop, measured in Chrome): 3.4 s before, 1.3 s after
+- **Files the homepage loads** (Scripts, images and styles): 102 before, 10 after
 - **Phone, name and address** (Out of 15): 8/15 before, 15/15 after
 - **Technical SEO and indexing** (Out of 15): 5/15 before, 14/15 after
 - **Content and service pages** (Out of 15): 3/15 before, 14/15 after
