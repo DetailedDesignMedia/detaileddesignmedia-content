@@ -55,7 +55,7 @@ No, they work together. The [llms.txt file](https://detaileddesignmedia.com/blog
 
 ## Should a small business bother?
 
-If you're already doing the basics of [local SEO](https://detaileddesignmedia.com/blog/local-seo-small-business/), a markdown mirror is a small extra step that makes your site easier for AI tools to read accurately. It doesn't change your design, it doesn't affect your Google rankings negatively, and it's one of the more concrete things you can do for [answer engine optimization](https://detaileddesignmedia.com/blog/what-is-aeo/).
+Only after the basics. A markdown mirror won't move your Google rankings, and Google says its AI answers don't need special AI files. Some AI tools read clean text more reliably, so it's a cheap extra on sites we build, but it's not where we'd start. Accurate listings, reviews and clear service pages matter far more for [local SEO](https://detaileddesignmedia.com/blog/local-seo-small-business/) and [answer engine optimization](https://detaileddesignmedia.com/blog/what-is-aeo/).
 
 ## Markdown mirror checklist
 

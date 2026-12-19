@@ -58,7 +58,7 @@ Under the hood, a few things help search engines and AI assistants understand yo
 
 - [Schema markup](https://detaileddesignmedia.com/blog/schema-markup-local-business/) that states your business details in a format machines read directly.
 - [Google Search Console](https://detaileddesignmedia.com/blog/google-search-console-guide/), so you can see what you rank for and catch problems early.
-- An [llms.txt file](https://detaileddesignmedia.com/blog/what-is-llms-txt/) and [markdown mirrors](https://detaileddesignmedia.com/blog/markdown-mirrors/), which give AI assistants a clean summary of your business. That's the core of [answer engine optimization](https://detaileddesignmedia.com/blog/what-is-aeo/).
+- Optional extras like an [llms.txt file](https://detaileddesignmedia.com/blog/what-is-llms-txt/) and [markdown mirrors](https://detaileddesignmedia.com/blog/markdown-mirrors/). They give some AI tools a clean summary, but the core of [answer engine optimization](https://detaileddesignmedia.com/blog/what-is-aeo/) is the same as local SEO: accurate listings, reviews and pages that answer real questions.
 
 ## Where to start
 

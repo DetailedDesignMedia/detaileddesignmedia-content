@@ -18,7 +18,7 @@ SEO is about ranking a page in search results. AEO is about being the source an 
 
 - **Answers beat keywords.** AI assistants look for a direct, factual answer to a question. A page that states what a service costs, how long it takes and how long it lasts is easier to quote than a page full of marketing copy.
 - **Facts have to agree everywhere.** If your hours on Google say one thing and your website says another, an AI has to guess, and it may leave you out instead.
-- **Clean text matters.** AI tools read your site as text. Menus, pop-ups, sliders and scripts get in the way. Files written for machines, like [llms.txt](https://detaileddesignmedia.com/blog/what-is-llms-txt/) and [markdown mirrors](https://detaileddesignmedia.com/blog/markdown-mirrors/), give them a clean copy.
+- **Clean text matters.** AI tools read your site as text. Menus, pop-ups, sliders and scripts get in the way. Files written for machines, like [llms.txt](https://detaileddesignmedia.com/blog/what-is-llms-txt/) and [markdown mirrors](https://detaileddesignmedia.com/blog/markdown-mirrors/), give some tools a clean copy, though Google says its AI answers don't need them.
 
 ## What AEO looks like on a real site
 
@@ -50,7 +50,7 @@ AI assistants mention reputation when they recommend a business. A strong Google
 
 ## Is AEO worth it for a small business?
 
-Yes, and mostly because it costs little extra. Nearly everything that helps AI assistants also helps Google: clear service pages, honest answers, accurate listings and good reviews. The AI-specific pieces, llms.txt and a markdown mirror, take a few hours to set up and then mostly maintain themselves.
+Yes, and mostly because it costs little extra. Nearly everything that helps AI assistants also helps Google: clear service pages, honest answers, accurate listings and good reviews. The AI-specific extras, llms.txt and a markdown mirror, are optional. Google says it doesn't use them, so treat them as a cheap bonus, not the main event.
 
 The businesses that do this now have an easier time being the name an assistant suggests, because in most local categories the competition hasn't started yet.
 
@@ -58,8 +58,7 @@ The businesses that do this now have an easier time being the name an assistant 
 
 - Write a direct answer to each question customers ask you, on the page about that service.
 - Add LocalBusiness schema with your real hours, address, phone and service area.
-- Publish an llms.txt file at the root of your site.
-- Offer a clean markdown version of your key pages.
+- Optional: publish an llms.txt file and clean markdown copies of your key pages.
 - Make your name, address and phone match everywhere.
 - Keep earning reviews and reply to them.
 - Check how AI assistants describe you today. Ask ChatGPT or Gemini "Who does [your service] in [your town]?" and see what comes back.

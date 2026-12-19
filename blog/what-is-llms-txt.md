@@ -3,12 +3,12 @@ title: "What is llms.txt, and does a local business need one?"
 url: https://detaileddesignmedia.com/blog/what-is-llms-txt/
 date: 2026-12-13
 author: Tanner and Natalie Broady, Detailed Design Media
-description: "llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, how Oregon Detail Co's is built, and how to add one to WordPress or Squarespace."
+description: "llms.txt is a plain-text file that tells AI assistants what your business does. Here's what goes in one, what it does and doesn't do, and how to add one to WordPress or Squarespace."
 ---
 
 # What is llms.txt, and does a local business need one?
 
-An llms.txt file is a short, plain-text summary of your website written for AI assistants. It sits at the root of your site, at yourdomain.com/llms.txt, and tells tools like ChatGPT, Claude and Gemini what your business is, what you offer and which pages matter.
+An llms.txt file is a short, plain-text summary of your website written for AI assistants. It sits at the root of your site, at yourdomain.com/llms.txt, and gives AI tools that look for it a summary of what your business is, what you offer and which pages matter.
 
 Think of it as the paragraph you'd want an assistant to read before it recommends you.
 
@@ -69,7 +69,9 @@ Oregon Detail's site runs on Squarespace, and Squarespace now has a built-in llm
 
 ## Does a local business really need one?
 
-It isn't required, and no one can promise that a given AI tool reads it every time. But it's cheap to make, it takes an afternoon, and it's one of the few things you can do that's aimed squarely at AI assistants. Combined with [schema markup](https://detaileddesignmedia.com/blog/schema-markup-local-business/) and consistent listings, it makes your business easier to describe accurately.
+Not to rank. Google says it doesn't use llms.txt for Search or for its AI answers, and you don't need any special AI file to show up there. Many AI crawlers never ask for the file at all.
+
+What it can do is give the tools that do read it a clean, accurate summary. It takes an afternoon, so we add one to the sites we build, but we treat it as an optional extra. What actually gets a local business recommended is the same as local SEO: accurate listings, good reviews, clear service pages and [schema markup](https://detaileddesignmedia.com/blog/schema-markup-local-business/).
 
 The bigger risk is a stale file. If your prices or hours change, update llms.txt the same day you update your website, or the AI gets told two different things.
 
