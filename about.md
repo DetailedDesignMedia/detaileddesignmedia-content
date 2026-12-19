@@ -35,6 +35,12 @@ Every project begins the same way.
 
 **What don't you do?** We don't guarantee rankings or AI recommendations, we don't use subcontractors, and we don't keep your domain or accounts in our name.
 
+## Guides on this topic
+
+- [12 questions to ask a web designer before you hire one](https://detaileddesignmedia.com/blog/questions-to-ask-a-web-designer/)
+- [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/)
+- [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

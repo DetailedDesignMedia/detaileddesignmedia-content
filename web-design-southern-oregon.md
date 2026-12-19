@@ -31,6 +31,12 @@ We're in Eugene, a straight drive down I-5. The audit and quote happen by phone 
 
 **How much does a website cost?** Launch websites start at $3,500 and larger Pro websites at $6,500. Care plans start at $175 a month, and freelance web work and mentoring is $120 an hour. You get a fixed, written quote after the free audit.
 
+## Guides on this topic
+
+- [Local SEO for small businesses: what actually moves the needle](https://detaileddesignmedia.com/blog/local-seo-small-business/)
+- [City pages for service businesses: how to rank in the towns you serve](https://detaileddesignmedia.com/blog/city-pages-for-service-businesses/)
+- [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

@@ -37,6 +37,12 @@ A baseline at launch, fixes in order, then the same check every month so you can
 
 **What do we get each month?** A short report: your position for each question in each assistant, who's ahead of you, what the assistants said about you, any new links or listings you picked up, and what we're doing next.
 
+## Guides on this topic
+
+- [How to check if ChatGPT recommends your business](https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business/)
+- [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/)
+- [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

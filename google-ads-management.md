@@ -33,6 +33,11 @@ We start by looking at what your current account is actually doing.
 
 **Who owns the ad account?** You do. The Google Ads account stays in your name, and we're added as a user.
 
+## Guides on this topic
+
+- [Websites for emergency service businesses: what gets the phone to ring](https://detaileddesignmedia.com/blog/websites-for-emergency-service-businesses/)
+- [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

@@ -33,6 +33,12 @@ Most profiles need a one-time cleanup, then a little attention every week.
 
 **What does it cost?** Profile setup is included with every Launch website. Ongoing profile work is part of the Growth plan, from $900 a month, and one-off cleanups are $120 an hour.
 
+## Guides on this topic
+
+- [Google Business Profile health checklist](https://detaileddesignmedia.com/blog/google-business-profile-checklist/)
+- [Why Google reviews matter, and how to get more of them](https://detaileddesignmedia.com/blog/why-google-reviews-matter/)
+- [NAP consistency: why your name, address and phone must match everywhere](https://detaileddesignmedia.com/blog/nap-consistency/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

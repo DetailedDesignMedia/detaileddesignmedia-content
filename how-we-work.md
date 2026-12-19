@@ -35,6 +35,10 @@ The same steps for every project.
 
 **Can you guarantee rankings or AI recommendations?** No, and be careful with anyone who does. We'll show you what we changed and what moved.
 
+## Guides on this topic
+
+- [12 questions to ask a web designer before you hire one](https://detaileddesignmedia.com/blog/questions-to-ask-a-web-designer/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

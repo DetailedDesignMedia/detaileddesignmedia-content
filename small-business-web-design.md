@@ -37,6 +37,12 @@ The same process whether you're in Oregon or out of state: everything happens by
 
 **What do you build websites on?** Mostly custom-coded WordPress, and Squarespace when it fits the business. Either way, you own your domain, hosting and accounts.
 
+## Guides on this topic
+
+- [12 questions to ask a web designer before you hire one](https://detaileddesignmedia.com/blog/questions-to-ask-a-web-designer/)
+- [City pages for service businesses: how to rank in the towns you serve](https://detaileddesignmedia.com/blog/city-pages-for-service-businesses/)
+- [Websites for emergency service businesses: what gets the phone to ring](https://detaileddesignmedia.com/blog/websites-for-emergency-service-businesses/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

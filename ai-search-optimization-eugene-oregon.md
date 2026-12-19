@@ -37,6 +37,12 @@ Three steps, starting with a free audit. You see exactly what the assistants say
 
 **Do you work outside Eugene?** Yes. We work with businesses nationwide, not just in Oregon. The audit, quote and project happen by phone and email, and we're happy to meet in person anywhere in Oregon.
 
+## Guides on this topic
+
+- [What is AEO? Answer engine optimization for local businesses](https://detaileddesignmedia.com/blog/what-is-aeo/)
+- [How to check if ChatGPT recommends your business](https://detaileddesignmedia.com/blog/check-if-chatgpt-recommends-your-business/)
+- [Schema markup for local businesses, explained](https://detaileddesignmedia.com/blog/schema-markup-local-business/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.

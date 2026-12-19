@@ -31,6 +31,11 @@ Care plans come with every site we build, and we can take over sites built by so
 
 **Do I own my site?** Yes. Your domain, site and accounts stay in your name.
 
+## Guides on this topic
+
+- [12 questions to ask a web designer before you hire one](https://detaileddesignmedia.com/blog/questions-to-ask-a-web-designer/)
+- [Google Search Console for small business owners](https://detaileddesignmedia.com/blog/google-search-console-guide/)
+
 ## Get a free audit
 
 Request a free web presence audit at https://detaileddesignmedia.com/#start or call 541-600-4141. Online businesses get a custom audit within 24 hours.
