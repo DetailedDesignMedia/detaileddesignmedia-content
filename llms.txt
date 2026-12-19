@@ -83,7 +83,7 @@ Websites:
 Monthly plans:
 
 - Care plan: from $175/month. Hosting, SSL, backups, updates, uptime monitoring and one hour of edits each month.
-- Growth plan (local SEO and AEO): from $900/month. Google Business Profile posts, listings, new pages and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings.
+- Growth plan (local SEO and AEO): from $900/month. Google Business Profile posts, listings, new pages built from the business's own Search Console data (long-tail searches it already ranks for but not at #1) and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings.
 - Google Ads management: from $400/month. Campaign rebuild and management with before-and-after reporting. Ad spend is paid to Google separately and is not included.
 
 ## The free web presence audit
@@ -172,7 +172,7 @@ Yes, from $400/month, with a campaign rebuild and before-and-after reporting. Ad
 Hosting, SSL, backups, updates, uptime monitoring and one hour of edits each month, from $175/month.
 
 **What does the Growth plan include?**
-Local SEO and AEO work each month: Google Business Profile posts, listings, new pages and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings. From $900/month.
+Local SEO and AEO work each month: Google Business Profile posts, listings, new pages built from the business's own Search Console data (long-tail searches it already ranks for but not at #1) and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings. From $900/month.
 
 **Can you tell if ChatGPT recommends my business?**
 Yes. Every website build includes a free baseline: Detailed Design Media asks ChatGPT, Google AI Mode, Gemini and Bing the questions customers ask, records who they recommend, and compares the business's backlinks with its competitors'. On the Growth plan the same check is re-run every month. AI answers vary from run to run, so results are reported as a trend, not a guarantee. Details: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/

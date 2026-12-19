@@ -40,7 +40,7 @@ Starting prices for most local businesses. After the free audit or launch plan y
 - **Landing page:** from $1,200
 - **Freelance web work and mentoring:** $120/hour, one-hour minimum. One-off changes and fixes, small builds, or one-on-one coaching on your website and SEO
 - **Care plan:** from $175/month
-- **Growth plan, local SEO and AEO:** from $900/month, including monthly AI visibility and backlink tracking
+- **Growth plan, local SEO and AEO:** from $900/month, including new pages built from your Search Console data and monthly AI visibility and backlink tracking
 - **Google Ads management:** from $400/month, ad spend paid to Google separately
 
 ## How a website project works
