@@ -29,12 +29,16 @@ Most small business sites run on WordPress or a similar system, with a theme and
 - **What to do:** keep the SSL certificate renewing automatically, use strong logins with two-factor sign-in where possible, and remove old user accounts.
 - **Without it:** browsers show a "Not secure" warning when a certificate lapses, and many visitors leave on the spot.
 
+We found two client sites in 2026 whose certificates were being renewed by hand. We set both to renew automatically on the server, so nobody has to remember.
+
 ## The "unstyled on phones" problem
 
 One problem we check for on every site: a page that loads without its design, as plain black text on white, usually on phones. The cause is often mixed content. The page itself loads over https, but its stylesheet or images are requested over plain http, and the phone's browser blocks them. A page cache can make it worse by saving a copy built over http and serving it to everyone.
 
 - **What to do:** force http to https at the server, make sure every stylesheet, script and image loads over https, and stop the cache from saving http copies.
 - **Without it:** some visitors see a broken site while it looks fine on your own computer.
+
+We ran into this on a client's site in December 2026: on phones, the homepage sometimes loaded as plain text, while it looked fine on a desktop. The page cache had saved a copy built over http and was handing it to visitors. Since then we run a mixed content check on every site we build or launch.
 
 ## Uptime and speed
 

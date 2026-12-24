@@ -33,6 +33,8 @@ Urgent searches are almost always local: "locksmith Springfield," "water damage 
 
 Build a page for each town you regularly run calls in, with real details: typical arrival times, the areas you cover and jobs you've done there. Our guide to [city pages for service businesses](https://detaileddesignmedia.com/blog/city-pages-for-service-businesses/) walks through what goes on each page and how to avoid thin, copy-paste pages.
 
+When we rebuilt the website for [Bio-Synergy Environmental](https://detaileddesignmedia.com/bio-synergy-environmental-case-study/), a spill and hazmat cleanup company in Eugene, we started with a page for every town in its service area. Most of those pages ended up saying nearly the same thing. We kept the five towns where the owners could give us real local details (Eugene, Springfield, Cottage Grove, Oakridge and Highway 58, and Mapleton), folded the rest into one service area page, and redirected the old page addresses to it.
+
 ## Be clear about pricing
 
 People in a hurry are afraid of getting overcharged. You don't have to publish a full price list, but say how pricing works: a service call fee, an after-hours rate, whether you quote before starting. A short, honest pricing section heads off a lot of angry reviews.

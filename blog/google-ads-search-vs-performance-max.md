@@ -22,6 +22,8 @@ Performance Max chases whatever you tell it counts as a conversion, at the lowes
 
 A common example: you add tracking for taps on your phone number. On a phone app or a game, an ad's call button sits where thumbs tap by mistake. Google sees cheap "calls," shifts more budget to those placements, and your spend moves away from people actually searching for your service. The dashboard can look healthy while real calls fall.
 
+In December 2026 we found exactly this on a local service client's account. About a week after phone-tap tracking was added, Performance Max had moved roughly 70% of the spend into display and app ads, many of them shown on phone lock screens and inside apps. The conversion count looked fine. We replaced those campaigns with Search-only campaigns aimed at the client's services and towns, and we now check spend by channel and search terms every Monday.
+
 It isn't that Performance Max is bad. Larger businesses with lots of sales data, online stores and good conversion tracking often do well with it. On a small local budget, there's less room for the system to learn, and one bad signal can steer most of the spend.
 
 ## How to check where your money is going
