@@ -3,6 +3,7 @@
 Detailed Design Media designs, builds and ranks websites for local businesses, on Google and in AI assistants like ChatGPT. Sites are hand-coded, fast on phones and built to make the phone ring.
 
 - Phone: [541-600-4141](tel:+15416004141)
+- Hours: Monday to Friday, 9 AM to 6 PM
 - Email: admin@detaileddesignmedia.com
 - Address: 860 Conger St Unit 14, Eugene, OR 97402
 
@@ -39,9 +40,11 @@ Starting prices for most local businesses. After the free audit or launch plan y
 - **Pro website:** from $6,500 (10 to 25 pages, booking or payments, baseline AI visibility and backlink report included)
 - **Landing page:** from $1,200
 - **Freelance web work and mentoring:** $120/hour, one-hour minimum. One-off changes and fixes, small builds, or one-on-one coaching on your website and SEO
+- **Hosting:** from $29/month
 - **Care plan:** from $175/month
-- **Google Ads management:** from $400/month, ad spend paid to Google separately
-- **Growth plan, local SEO and AEO:** from $900/month, including new pages built from your Search Console data and monthly AI visibility and backlink tracking
+- **Growth plan, local SEO, AEO and Google Ads:** from $650/month, including a blog post a month, listings, new pages built from your Search Console data, Google Ads management (included for ad budgets up to $2,000/month, then 15% of spend) and monthly AI visibility and backlink tracking
+- **Autopilot plan:** from $1,500/month, everything in Growth plus social posts, job videos, review replies, campaigns and design
+- **Google Ads management on its own:** from $400/month, ad spend paid to Google separately
 
 ## How a website project works
 
@@ -58,10 +61,10 @@ Detailed Design Media is run by Tanner and Natalie Broady, who own Oregon Detail
 - [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. [Markdown](https://detaileddesignmedia.com/web-design-southern-oregon.md)
 - [AI search optimization in Eugene](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon/): AEO and GEO for local businesses: testing what ChatGPT, Google AI Mode, Bing and Gemini recommend, then fixing the profiles, directories and pages they read. [Markdown](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon.md)
 - [AI visibility and backlink tracking](https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/): Where ChatGPT, Google AI Mode, Gemini and Bing recommend a business, the sources they read, and backlink gaps against local competitors. Free baseline with every website build; monthly on the Growth plan. [Markdown](https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking.md)
-- [Local SEO in Eugene](https://detaileddesignmedia.com/local-seo-eugene-oregon/): Google Business Profile, reviews, listings, service pages and a monthly report on calls and rankings. Growth plan from $900/month. [Markdown](https://detaileddesignmedia.com/local-seo-eugene-oregon.md)
+- [Local SEO in Eugene](https://detaileddesignmedia.com/local-seo-eugene-oregon/): Google Business Profile, reviews, listings, service pages and a monthly report on calls and rankings. Growth plan from $650/month. [Markdown](https://detaileddesignmedia.com/local-seo-eugene-oregon.md)
 - [Google Business Profile management](https://detaileddesignmedia.com/google-business-profile-management/): Setup, verification help, categories, photos, posts and replies to every review. The client stays the owner. [Markdown](https://detaileddesignmedia.com/google-business-profile-management.md)
-- [Website care plans](https://detaileddesignmedia.com/website-care-plans/): Hosting, SSL, backups, updates, uptime monitoring and an hour of edits each month, from $175/month. [Markdown](https://detaileddesignmedia.com/website-care-plans.md)
-- [Google Ads management](https://detaileddesignmedia.com/google-ads-management/): Campaign rebuilds and management with weekly spend checks and before-and-after reporting, from $400/month plus ad spend. [Markdown](https://detaileddesignmedia.com/google-ads-management.md)
+- [Website care plans](https://detaileddesignmedia.com/website-care-plans/): Hosting behind Cloudflare Enterprise (firewall, DDoS protection, CDN), SSL, backups, updates, uptime monitoring and an hour of edits each month, from $175/month. [Markdown](https://detaileddesignmedia.com/website-care-plans.md)
+- [Google Ads management](https://detaileddesignmedia.com/google-ads-management/): Campaign rebuilds and management with weekly spend checks and before-and-after reporting, included in the Growth plan, or on its own from $400/month plus ad spend. [Markdown](https://detaileddesignmedia.com/google-ads-management.md)
 - [How we work](https://detaileddesignmedia.com/how-we-work/): Who does the work, fixed written quotes, month-to-month plans with 30 days' notice, account ownership, and what happens when a client leaves (free full backup; migration help $120/hour). [Markdown](https://detaileddesignmedia.com/how-we-work.md)
 - [About](https://detaileddesignmedia.com/about/): Who runs Detailed Design Media (Tanner and Natalie Broady, owners of Oregon Detail Co since 2016), location and hours, services, prices and who we work with. [Markdown](https://detaileddesignmedia.com/about.md)
 - [Site map](https://detaileddesignmedia.com/sitemap/): Every page and guide on the site. [Markdown](https://detaileddesignmedia.com/sitemap.md)

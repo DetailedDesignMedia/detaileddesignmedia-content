@@ -27,7 +27,7 @@ We start by looking at what your current account is actually doing.
 
 **How much should I spend on ads?** It depends on your town, your trade and how many calls you can handle. We'll suggest a starting budget after the account review, and you can change it any time.
 
-**Is ad spend included in your fee?** No. You pay Google directly for clicks. Our management fee starts at $400 a month.
+**Is ad spend included in your fee?** No. You pay Google directly for clicks. Management is included in the Growth plan, from $650 a month, for ad budgets up to $2,000 a month. On its own it starts at $400 a month.
 
 **Why do my ads spend money but not bring calls?** Usually it's broad settings sending your budget to apps, videos or unrelated searches. We check spend by channel and search terms every week to catch that.
 

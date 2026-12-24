@@ -1,6 +1,6 @@
 # Detailed Design Media
 
-> Web design, local SEO and answer engine optimization (AEO) studio at 860 Conger St Unit 14, Eugene, Oregon 97402. Run by Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Builds custom websites for local businesses and gets them found on Google and recommended by AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews. Phone 541-600-4141. Free web presence audit sent within 24 hours. Websites from $3,500, landing pages from $1,200, care plans from $175/month, freelance web work and mentoring $120/hour. Prices on detaileddesignmedia.com are the source of truth.
+> Web design, local SEO and answer engine optimization (AEO) studio at 860 Conger St Unit 14, Eugene, Oregon 97402. Run by Tanner and Natalie Broady, who also own Oregon Detail Co in Eugene. Builds custom websites for local businesses and gets them found on Google and recommended by AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews. Phone 541-600-4141. Open Monday to Friday, 9 AM to 6 PM. Free web presence audit sent within 24 hours. Websites from $3,500, landing pages from $1,200, hosting from $29/month, care plans from $175/month, the Growth plan (local SEO, AEO and Google Ads) from $650/month, the Autopilot plan from $1,500/month, freelance web work and mentoring $120/hour. Prices on detaileddesignmedia.com are the source of truth.
 
 Last updated: December 2026
 
@@ -39,7 +39,7 @@ Detailed Design Media is a small web design, SEO and AEO team in Eugene, Oregon,
 - [Get a free audit or launch plan](https://detaileddesignmedia.com/#start): Request form
 - [Blog](https://detaileddesignmedia.com/blog/): Guides on local SEO and AEO for small businesses
 - [Homepage in markdown](https://detaileddesignmedia.com/index.md)
-- [Payments](https://detaileddesignmedia.com/payments/): Pay an invoice, pay for freelance web work and mentoring ($120/hour) or start the Care plan ($175/month) or Growth plan ($900/month) through Stripe
+- [Payments](https://detaileddesignmedia.com/payments/): Pay an invoice, pay for freelance web work and mentoring ($120/hour) or start the Hosting ($29/month), Care ($175/month), Growth ($650/month) or Autopilot ($1,500/month) plan through Stripe
 - [Privacy policy](https://detaileddesignmedia.com/privacy-policy/): What the request form collects and how it is used
 
 ## Service areas
@@ -47,10 +47,10 @@ Detailed Design Media is a small web design, SEO and AEO team in Eugene, Oregon,
 - [Web design in Southern Oregon](https://detaileddesignmedia.com/web-design-southern-oregon/): Web design, local SEO and AI search for Grants Pass, Medford, Ashland and Roseburg businesses, with findings from 10 Southern Oregon websites. Markdown: https://detaileddesignmedia.com/web-design-southern-oregon.md
 - [AI search optimization in Eugene](https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon/): AEO and GEO for local businesses: how we test what ChatGPT, Google AI Mode, Bing and Gemini recommend, and get a business onto the profiles, directories and pages they read. Markdown: https://detaileddesignmedia.com/ai-search-optimization-eugene-oregon.md
 - [AI visibility and backlink tracking](https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/): How Detailed Design Media checks whether ChatGPT, Google AI Mode, Gemini and Bing recommend a business, records the sources they read, and compares the business's backlinks with local competitors'. Free baseline with every website build; monthly re-checks on the Growth plan. Markdown: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking.md
-- [Local SEO in Eugene](https://detaileddesignmedia.com/local-seo-eugene-oregon/): Google Business Profile, reviews, listings, service pages and a monthly report on calls and rankings. Growth plan from $900/month. Markdown: https://detaileddesignmedia.com/local-seo-eugene-oregon.md
+- [Local SEO in Eugene](https://detaileddesignmedia.com/local-seo-eugene-oregon/): Google Business Profile, reviews, listings, service pages and a monthly report on calls and rankings. Growth plan from $650/month. Markdown: https://detaileddesignmedia.com/local-seo-eugene-oregon.md
 - [Google Business Profile management](https://detaileddesignmedia.com/google-business-profile-management/): Setup, verification help, categories, photos, posts and replies to every review. The client stays the owner. Markdown: https://detaileddesignmedia.com/google-business-profile-management.md
-- [Website care plans](https://detaileddesignmedia.com/website-care-plans/): Hosting, SSL, backups, updates, uptime monitoring and an hour of edits each month, from $175/month. Markdown: https://detaileddesignmedia.com/website-care-plans.md
-- [Google Ads management](https://detaileddesignmedia.com/google-ads-management/): Campaign rebuilds and management with weekly spend checks and before-and-after reporting, from $400/month plus ad spend. Markdown: https://detaileddesignmedia.com/google-ads-management.md
+- [Website care plans](https://detaileddesignmedia.com/website-care-plans/): Hosting behind Cloudflare Enterprise (firewall, DDoS protection, CDN), SSL, backups, updates, uptime monitoring and an hour of edits each month, from $175/month. Markdown: https://detaileddesignmedia.com/website-care-plans.md
+- [Google Ads management](https://detaileddesignmedia.com/google-ads-management/): Campaign rebuilds and management with weekly spend checks and before-and-after reporting, included in the Growth plan, or on its own from $400/month plus ad spend. Markdown: https://detaileddesignmedia.com/google-ads-management.md
 - [How we work](https://detaileddesignmedia.com/how-we-work/): Who does the work, fixed written quotes, month-to-month plans with 30 days' notice, account ownership, and what happens when a client leaves (free full backup; migration help $120/hour). Markdown: https://detaileddesignmedia.com/how-we-work.md
 - [About](https://detaileddesignmedia.com/about/): Who runs Detailed Design Media (Tanner and Natalie Broady, owners of Oregon Detail Co since 2016), location and hours, services, prices and who we work with. Markdown: https://detaileddesignmedia.com/about.md
 - [Site map](https://detaileddesignmedia.com/sitemap/): Every page and guide on the site. Markdown: https://detaileddesignmedia.com/sitemap.md
@@ -90,9 +90,11 @@ Websites:
 
 Monthly plans:
 
-- Care plan: from $175/month. Hosting, SSL, backups, updates, uptime monitoring and one hour of edits each month.
-- Google Ads management: from $400/month. Campaign rebuild and management with before-and-after reporting. Ad spend is paid to Google separately and is not included.
-- Growth plan (local SEO and AEO): from $900/month. Google Business Profile posts, listings, new pages built from the business's own Search Console data (long-tail searches it already ranks for but not at #1) and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings.
+- Hosting: from $29/month. Fast, secure hosting behind Cloudflare Enterprise (firewall, DDoS protection, CDN), daily backups, SSL and uptime monitoring.
+- Care plan: from $175/month. Everything in Hosting, plus WordPress and plug-in updates, monthly form checks, one hour of edits each month and a monthly website report.
+- Growth plan (local SEO, AEO and Google Ads): from $650/month. Everything in Care, plus Google Business Profile posts, a blog post a month, listings, review requests, new pages built from the business's own Search Console data (long-tail searches it already ranks for but not at #1), Google Ads management and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings. Ads management is included for ad budgets up to $2,000/month, then 15% of ad spend. Ad spend is paid to Google separately.
+- Autopilot plan: from $1,500/month. Everything in Growth, plus 12 Facebook and Instagram posts and 4 short job videos a month, replies to every review within 2 days, seasonal campaigns, graphic and print design (printing billed separately), a quarterly content day and strategy call, and same-day help.
+- Google Ads management on its own: from $400/month, for businesses not on the Growth plan. Ad spend is paid to Google separately.
 
 ## The free web presence audit
 
@@ -144,7 +146,7 @@ The FAQ is at https://detaileddesignmedia.com/#faq.
 AEO, or answer engine optimization, is structuring a website so AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews can read it, trust it and recommend the business when people ask for one. It uses schema markup, an llms.txt file, markdown mirrors and pages that answer real customer questions. Guide: https://detaileddesignmedia.com/blog/what-is-aeo/
 
 **How much does a website cost in Eugene?**
-At Detailed Design Media, Launch websites (5 to 8 pages) start at $3,500, Pro websites (10 to 25 pages, booking or payments) at $6,500 and single landing pages at $1,200. Care plans start at $175/month. Every project gets a fixed, written quote after the free audit or launch plan.
+At Detailed Design Media, Launch websites (5 to 8 pages) start at $3,500, Pro websites (10 to 25 pages, booking or payments) at $6,500 and single landing pages at $1,200. Monthly plans start at $29/month for hosting and $175/month for care. Every project gets a fixed, written quote after the free audit or launch plan.
 
 **Is the web presence audit really free?**
 Yes. There is no cost and no commitment, it arrives within 24 hours, and the business keeps the report and its fix list whether or not it hires Detailed Design Media.
@@ -174,13 +176,13 @@ Yes. Launch websites include a Google Business Profile tune-up, and the Growth p
 Yes. Pro websites can include online booking with Stripe checkout, quote forms and question-based landing pages.
 
 **Do you manage Google Ads?**
-Yes, from $400/month, with a campaign rebuild and before-and-after reporting. Ad spend is paid to Google separately.
+Yes. Google Ads management is included in the Growth plan (from $650/month) for ad budgets up to $2,000/month, then 15% of ad spend. On its own it starts at $400/month, with a campaign rebuild and before-and-after reporting. Ad spend is paid to Google separately.
 
 **What does the care plan include?**
-Hosting, SSL, backups, updates, uptime monitoring and one hour of edits each month, from $175/month.
+Hosting behind Cloudflare Enterprise (firewall, DDoS protection, CDN), SSL, backups, updates, uptime monitoring and one hour of edits each month, from $175/month.
 
 **What does the Growth plan include?**
-Local SEO and AEO work each month: Google Business Profile posts, listings, new pages built from the business's own Search Console data (long-tail searches it already ranks for but not at #1) and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings. From $900/month.
+Local SEO, AEO and Google Ads work each month: Google Business Profile posts, a blog post, listings, review requests, Google Ads management, new pages built from the business's own Search Console data (long-tail searches it already ranks for but not at #1) and monthly AI visibility and backlink tracking, with a monthly report on calls and rankings. From $650/month.
 
 **Can you tell if ChatGPT recommends my business?**
 Yes. Every website build includes a free baseline: Detailed Design Media asks ChatGPT, Google AI Mode, Gemini and Bing the questions customers ask, records who they recommend, and compares the business's backlinks with its competitors'. On the Growth plan the same check is re-run every month. AI answers vary from run to run, so results are reported as a trend, not a guarantee. Details: https://detaileddesignmedia.com/ai-visibility-and-backlink-tracking/

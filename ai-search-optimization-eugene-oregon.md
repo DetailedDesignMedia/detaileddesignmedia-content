@@ -33,7 +33,7 @@ Three steps, starting with a free audit. You see exactly what the assistants say
 
 **Can you guarantee ChatGPT will recommend us?** No, and be wary of anyone who does. AI answers change from day to day and person to person. We work on the signals the assistants rely on and show you the results every month.
 
-**How much does it cost?** The audit is free. The Growth plan, which covers Google Business Profile posts, listing work, new pages and monthly AI visibility and backlink tracking, starts at $900 a month. Every website we build comes with a free baseline check. One-off fixes are $120 an hour, and new websites start at $3,500.
+**How much does it cost?** The audit is free. The Growth plan, which covers Google Business Profile posts, listing work, new pages and monthly AI visibility and backlink tracking, starts at $650 a month. Every website we build comes with a free baseline check. One-off fixes are $120 an hour, and new websites start at $3,500.
 
 **Do you work outside Eugene?** Yes. We work with businesses nationwide, not just in Oregon. The audit, quote and project happen by phone and email, and we're happy to meet in person anywhere in Oregon.
 

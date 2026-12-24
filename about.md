@@ -12,7 +12,7 @@ Everything a customer, or an AI assistant, should know about who we are.
 - **Why we started:** We built Oregon Detail Co's website, Google presence and AI search visibility ourselves. Detailed Design Media brings the same work to other businesses.
 - **Where to find us:** 860 Conger St Unit 14, Eugene, OR 97402. Open Monday to Friday, 9 AM to 6 PM. Call 541-600-4141 or email admin@detaileddesignmedia.com.
 - **What we do:** Custom websites, local SEO, Google Business Profile management, AI search optimization (AEO), Google Ads management, and website hosting and care.
-- **What it costs:** Websites from $3,500 (Launch) and $6,500 (Pro). Care plans from $175 a month, Google Ads management from $400 a month, the Growth plan from $900 a month and hourly work at $120 an hour.
+- **What it costs:** Websites from $3,500 (Launch) and $6,500 (Pro). Hosting from $29 a month, care plans from $175 a month, the Growth plan (local SEO, AEO and Google Ads) from $650 a month, the Autopilot plan from $1,500 a month and hourly work at $120 an hour.
 - **Who we work with:** Small and local businesses in Eugene, Springfield, Salem and Southern Oregon, and businesses anywhere in the United States.
 
 ## How a project starts

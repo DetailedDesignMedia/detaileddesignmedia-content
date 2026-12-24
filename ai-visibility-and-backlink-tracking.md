@@ -25,7 +25,7 @@ A baseline at launch, fixes in order, then the same check every month so you can
 
 ## AI visibility tracking questions
 
-**How much does it cost?** The baseline is free with every website we build. Monthly re-checks are part of the Growth plan, which also covers Google Business Profile posts, listing work and new pages, from $900 a month.
+**How much does it cost?** The baseline is free with every website we build. Monthly re-checks are part of the Growth plan, which also covers Google Business Profile posts, listing work and new pages, from $650 a month.
 
 **Can we get tracking without a new website?** Yes. The Growth plan starts with the same baseline, then re-checks every month. If you're not sure where you stand, start with the free web presence audit, which includes a quick AI check.
 

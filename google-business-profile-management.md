@@ -31,7 +31,7 @@ Most profiles need a one-time cleanup, then a little attention every week.
 
 **My profile is suspended or won't verify. Can you help?** Yes. We'll work out why and walk you through Google's reinstatement or verification steps.
 
-**What does it cost?** Profile setup is included with every Launch website. Ongoing profile work is part of the Growth plan, from $900 a month, and one-off cleanups are $120 an hour.
+**What does it cost?** Profile setup is included with every Launch website. Ongoing profile work is part of the Growth plan, from $650 a month, and one-off cleanups are $120 an hour.
 
 ## Guides on this topic
 

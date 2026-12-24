@@ -8,12 +8,21 @@ Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-600-4141
 
 Everything a small business site needs to stay fast, safe and up to date.
 
-- **Hosting and SSL:** Fast managed hosting and a security certificate, so your site loads quickly and shows the padlock.
+- **Hosting and SSL:** Fast managed hosting behind Cloudflare Enterprise, with SSL, so your site loads quickly and shows the padlock.
 - **Updates:** WordPress, theme and plug-in updates, tested so nothing breaks.
 - **Backups:** Regular backups, so any change can be rolled back.
 - **Uptime monitoring:** We get an alert if your site goes down, usually before you notice.
 - **An hour of edits each month:** New prices, photos, staff, hours or a new page section. Just email or call.
 - **A real person:** You talk to the people who built your site, not a ticket queue.
+
+## Security on every site we host
+
+Every site on our hosting runs behind Cloudflare Enterprise, so visitors reach it through Cloudflare's network of more than 330 data centers and attacks are filtered out before they hit your server. Sites that stay with another host get a premium website firewall there instead.
+
+- **Firewall and DDoS protection:** Cloudflare's web application firewall blocks attacks, bad bots and traffic floods before they reach your site.
+- **Global CDN:** Pages and images load from the Cloudflare data center closest to each visitor, so the site stays fast on phones.
+- **Argo Smart Routing:** Each request takes the fastest open path across Cloudflare's network instead of the default route.
+- **Wildcard SSL:** One certificate covers your domain and its subdomains, so every page shows the padlock.
 
 ## How it works
 
@@ -26,6 +35,8 @@ Care plans come with every site we build, and we can take over sites built by so
 ## Website care questions
 
 **Can you take care of a site you didn't build?** Often, yes. We check it first and tell you what it needs before you sign up.
+
+**How do you protect my site from attacks?** Sites on our hosting run behind Cloudflare Enterprise, with a web application firewall, DDoS protection and SSL. If your site stays with another host, we put a premium website firewall in front of it there. Updates, backups and uptime monitoring cover the rest.
 
 **What if I need more than an hour of edits?** Extra work is billed at $120 an hour.
 
