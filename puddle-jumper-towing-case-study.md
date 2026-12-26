@@ -17,7 +17,7 @@ The DDM 100-point website scorecard, old site (December 8, 2026) against new. Ea
 - **AI readiness** (Out of 10): 2/10 before, 10/10 after
 - **Speed and code weight** (Out of 10): 4/10 before, 9/10 after
 - **Measurement and tracking** (Out of 10): 8/10 before, 10/10 after
-- **The new site today:** mobile PageSpeed 98 to 99, 83 pages live, 275 answered FAQs
+- **The new site today:** mobile PageSpeed 98 to 99, 90 pages live, 275 answered FAQs
 
 ## What the rebuild covered
 

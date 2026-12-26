@@ -10,7 +10,7 @@ The DDM 100-point website scorecard, old GoDaddy builder site against the new on
 
 - **Website score** (DDM scorecard, out of 100): 34 before, 95 after
 - **Full page load** (Desktop, measured in Chrome): 3.4 s before, 1.3 s after
-- **Files the homepage loads** (Scripts, images and styles): 102 before, 10 after
+- **Files the homepage loads** (Scripts, images and styles): 102 before, 8 after
 - **Phone, name and address** (Out of 15): 8/15 before, 15/15 after
 - **Technical SEO and indexing** (Out of 15): 5/15 before, 14/15 after
 - **Content and service pages** (Out of 15): 3/15 before, 14/15 after
@@ -19,11 +19,11 @@ The DDM 100-point website scorecard, old GoDaddy builder site against the new on
 - **AI readiness** (Out of 10): 1/10 before, 10/10 after
 - **Speed and code weight** (Out of 10): 5/10 before, 10/10 after
 - **Measurement and tracking** (Out of 10): 4/10 before, 9/10 after
-- **The new site today:** PageSpeed 100 on phones and desktop, 43 pages live
+- **The new site today:** PageSpeed 96 to 99 on phones and 98 on desktop, 28 pages live
 
 ## What the rebuild covered
 
-A page for each service, 20 town pages and 6 guides; services listed accurately; one shared address and phone on the site, in the schema and on the Google profile; old builder addresses redirected; a custom theme that scores 100 on PageSpeed; llms.txt, llms-full.txt and GitHub mirrors.
+A page for each service, 5 town pages and 6 guides; services listed accurately; one shared address and phone on the site, in the schema and on the Google profile; old builder addresses redirected; a custom theme that scores 96 to 99 on PageSpeed; llms.txt, llms-full.txt and GitHub mirrors.
 
 Detailed Design Media · 860 Conger St Unit 14, Eugene, OR 97402 · 541-600-4141 · admin@detaileddesignmedia.com
 
